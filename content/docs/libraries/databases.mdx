@@ -1,0 +1,37 @@
+---
+title: Databases
+description: Serverless SQL databases, schema migrations, and type-safe ORMs.
+---
+
+import { Callout } from 'fumadocs-ui/components/callout';
+
+# Databases & ORMs
+
+Modern web development favors type-safe query builders and serverless databases that scale to zero and branch like git.
+
+## Serverless Postgres & Cloud Databases
+
+### Neon
+- **Website:** [neon.tech](https://neon.tech)
+- **Model:** Serverless Postgres with instant branching, connection pooling, and autoscaling.
+- **Features:** Branching per pull request, zero-copy databases, Neon Auth, and Neon Realtime.
+
+<Callout type="tip">
+Use database branching to test schema migrations safely in isolated preview environments.
+</Callout>
+
+### Supabase
+- **Website:** [supabase.com](https://supabase.com)
+- **Model:** Open-source Firebase alternative powered by Postgres.
+- **Includes:** Database, Auth, Realtime, Storage, and Edge Functions.
+
+## Type-Safe ORMs & Query Builders
+
+### Drizzle ORM
+- **Website:** [orm.drizzle.team](https://orm.drizzle.team)
+- **Philosophy:** If you know SQL, you know Drizzle. Lightweight, zero dependencies, lightning fast.
+- **Command:** `npm install drizzle-orm @neondatabase/serverless`
+
+### Prisma
+- **Website:** [www.prisma.io](https://www.prisma.io)
+- **Philosophy:** Schema-first modeling with auto-generated client and type safety across relations.

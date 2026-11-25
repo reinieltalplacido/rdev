@@ -1,0 +1,21 @@
+{
+  "title": "Libraries",
+  "root": true,
+  "pages": [
+    "index",
+    "---Frontend---",
+    "ui-libraries",
+    "styling",
+    "animation",
+    "icons-and-assets",
+    "state-management",
+    "---Backend---",
+    "databases",
+    "auth",
+    "ai-tools",
+    "---Tooling---",
+    "utilities",
+    "testing",
+    "hosting"
+  ]
+}

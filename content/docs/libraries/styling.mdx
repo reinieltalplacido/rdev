@@ -1,0 +1,31 @@
+---
+title: Styling & CSS
+description: Modern CSS engines, utility frameworks, and component styling primitives.
+---
+
+import { Callout } from 'fumadocs-ui/components/callout';
+
+# Styling Systems & CSS
+
+Styling has evolved toward buildless utilities, atomic engines, and type-safe class variant authorities.
+
+## Frameworks & Engines
+
+### Tailwind CSS v4
+- **Website:** [tailwindcss.com](https://tailwindcss.com)
+- **New Architecture:** Ground-up rewrite in Rust (Oxide engine), 10x faster builds.
+- **CSS-First Config:** Native `@theme` directive directly in CSS instead of `tailwind.config.js`.
+- **Zero Config:** Auto-detects content files without complex `content` glob arrays.
+
+<Callout type="tip">
+Tailwind v4 is fully supported in this project with `@tailwindcss/turbopack` and native `@theme`.
+</Callout>
+
+### Class Variance Authority (CVA)
+- **Website:** [cva.style](https://cva.style)
+- **Purpose:** Type-safe variant management for components (e.g. `variant="outline"`, `size="sm"`).
+- **Pairs With:** `tailwind-merge` and `clsx` for conflict-free class composition.
+
+### Panda CSS
+- **Website:** [panda-css.com](https://panda-css.com)
+- **Purpose:** Universal, zero-runtime CSS-in-JS with full type safety and recipe systems.

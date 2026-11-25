@@ -1,0 +1,41 @@
+---
+title: Animation
+description: Physics-based animation libraries and gesture engines for modern web apps.
+---
+
+# Animation & Micro-interactions
+
+Delightful animations make web interfaces feel responsive and tactile without sacrificing performance.
+
+## Recommended Libraries
+
+### Motion (formerly Framer Motion)
+- **Website:** [motion.dev](https://motion.dev)
+- **Ecosystem:** React & Vanilla JavaScript.
+- **Best For:** Layout animations, drag gestures, scroll-linked animations, and exit animations.
+- **Key Feature:** Declarative `animate`, `whileHover`, `whileTap`, and `<AnimatePresence>`.
+
+```tsx
+import * as motion from "motion/react-client";
+
+export function FadeButton() {
+  return (
+    <motion.button
+      whileHover={{ scale: 1.05 }}
+      whileTap={{ scale: 0.95 }}
+      className="px-4 py-2 bg-blue-600 text-white rounded-lg"
+    >
+      Click Me
+    </motion.button>
+  );
+}
+```
+
+### GSAP (GreenSock)
+- **Website:** [gsap.com](https://gsap.com)
+- **Best For:** Complex timelines, SVG morphing, canvas/WebGL manipulation, and high-performance scroll triggers.
+- **Key Plugin:** `ScrollTrigger`.
+
+### AutoAnimate
+- **Website:** [auto-animate.formkit.com](https://auto-animate.formkit.com)
+- **Best For:** Zero-config animations for list re-ordering, additions, and deletions with just one line of code.

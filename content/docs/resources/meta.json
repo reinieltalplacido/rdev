@@ -1,0 +1,18 @@
+{
+  "title": "Resources",
+  "root": true,
+  "pages": [
+    "index",
+    "---Design---",
+    "design-inspiration",
+    "colors-and-palettes",
+    "typography-and-fonts",
+    "---Guides---",
+    "cheatsheets",
+    "developer-roadmaps",
+    "official-docs",
+    "---Media---",
+    "blogs-and-newsletters",
+    "podcasts"
+  ]
+}
