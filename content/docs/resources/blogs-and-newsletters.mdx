@@ -3,19 +3,70 @@ title: Blogs & News
 description: Top engineering blogs, individual thought leaders, and weekly email digests.
 ---
 
-# Blogs & Newsletters
-
 Stay up to date with the fast-moving JavaScript, React, and CSS ecosystems without getting overwhelmed.
 
 ## Engineering Blogs
 
-- **[Josh W. Comeau](https://www.joshwcomeau.com):** In-depth, beautifully interactive visual guides on React, CSS animations, and modern frontend mental models.
-- **[Lee Robinson](https://leerob.io/blog):** Practical insights on Next.js, web performance, product engineering, and developer experience.
-- **[Robin Wieruch](https://www.robinwieruch.de):** Comprehensive full-stack tutorials for React, Node, and TypeScript.
-- **[Overreacted (Dan Abramov)](https://overreacted.io):** Mental models for React, JavaScript semantics, and UI engineering.
+<ResourceGrid>
+  <ResourceCard
+    title="Josh W. Comeau"
+    url="https://www.joshwcomeau.com"
+    tags={['CSS & React', 'Interactive Guides', 'Animation']}
+    description="In-depth, interactive visual guides on React rendering, CSS Grid/Flexbox, layout animations, and frontend craft."
+    image="/previews/blogs/joshwcomeau.png"
+  />
+  <ResourceCard
+    title="Lee Robinson"
+    url="https://leerob.io"
+    tags={['Next.js', 'Product Engineering', 'DX']}
+    description="Practical essays on Next.js architecture, developer experience, product engineering, and modern web performance."
+    image="/previews/blogs/leerob.png"
+  />
+  <ResourceCard
+    title="Robin Wieruch"
+    url="https://www.robinwieruch.de"
+    tags={['React & Next.js', 'Full-Stack', 'TypeScript']}
+    description="Clear, hands-on tutorials covering React, Next.js App Router, TypeScript patterns, and full-stack architecture."
+    image="/previews/blogs/robinwieruch.png"
+  />
+  <ResourceCard
+    title="Overreacted"
+    url="https://overreacted.io"
+    tags={['Dan Abramov', 'React Internals', 'Essays']}
+    description="Dan Abramov's deep mental models for React Server Components, JavaScript semantics, and UI programming."
+    image="/previews/blogs/overreacted.png"
+  />
+</ResourceGrid>
 
 ## Weekly Newsletters
 
-- **[Bytes.dev](https://bytes.dev):** Hilarious, witty Monday/Thursday digest of JavaScript and web dev news with 200,000+ readers.
-- **[JavaScript Weekly](https://javascriptweekly.com):** Curated roundup of the best JS articles, tools, and releases every Friday.
-- **[Frontend Focus](https://frontendfoc.us):** Weekly newsletter covering HTML, CSS, WebGL, browsers, and accessibility.
+<ResourceGrid>
+  <ResourceCard
+    title="Bytes.dev"
+    url="https://bytes.dev"
+    tags={['Twice Weekly', 'JavaScript', '200k+ Readers']}
+    description="Entertaining, fast-paced Monday/Thursday digest covering JavaScript releases, browser news, and web tooling."
+    image="/previews/blogs/bytes.png"
+  />
+  <ResourceCard
+    title="JavaScript Weekly"
+    url="https://javascriptweekly.com"
+    tags={['Weekly Digest', 'Node & Web', 'Curated']}
+    description="Curated weekly email roundup of the best JavaScript articles, libraries, releases, and tutorials since 2010."
+    image="/previews/blogs/jsweekly.png"
+  />
+  <ResourceCard
+    title="Frontend Focus"
+    url="https://frontendfoc.us"
+    tags={['CSS & HTML', 'Browser Tech', 'Weekly']}
+    description="Weekly newsletter highlighting browser engineering, CSS platform updates, accessibility, and WebGL craft."
+    image="/previews/blogs/frontendfocus.png"
+  />
+  <ResourceCard
+    title="This Week In React"
+    url="https://thisweekinreact.com"
+    tags={['React & Next.js', 'React Native', 'Weekly']}
+    description="Focused weekly newsletter summarizing key React, Next.js, React Native, and ecosystem PRs and releases."
+    image="/previews/blogs/thisweekinreact.png"
+  />
+</ResourceGrid>

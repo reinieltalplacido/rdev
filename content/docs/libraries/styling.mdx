@@ -5,27 +5,55 @@ description: Modern CSS engines, utility frameworks, and component styling primi
 
 import { Callout } from 'fumadocs-ui/components/callout';
 
-# Styling Systems & CSS
-
 Styling has evolved toward buildless utilities, atomic engines, and type-safe class variant authorities.
 
 ## Frameworks & Engines
 
-### Tailwind CSS v4
-- **Website:** [tailwindcss.com](https://tailwindcss.com)
-- **New Architecture:** Ground-up rewrite in Rust (Oxide engine), 10x faster builds.
-- **CSS-First Config:** Native `@theme` directive directly in CSS instead of `tailwind.config.js`.
-- **Zero Config:** Auto-detects content files without complex `content` glob arrays.
+<ResourceGrid>
+  <ResourceCard
+    title="Tailwind CSS v4"
+    url="https://tailwindcss.com"
+    tags={['Utility-First', 'Oxide Engine', '@theme']}
+    description="Ground-up Rust rewrite with CSS-first @theme configuration, zero-config content detection, and 10x faster builds."
+    image="/previews/styling/tailwind.png"
+  />
+  <ResourceCard
+    title="Class Variance Authority (CVA)"
+    url="https://cva.style"
+    tags={['TypeScript', 'Variants', 'UI Primitives']}
+    description="Type-safe variant management for component APIs that pairs seamlessly with tailwind-merge and clsx."
+    image="/previews/styling/cva.png"
+  />
+  <ResourceCard
+    title="Panda CSS"
+    url="https://panda-css.com"
+    tags={['Zero-Runtime', 'Type-Safe', 'Recipes']}
+    description="Build-time CSS-in-JS engine generating static atomic CSS with RSC compatibility and multi-variant recipe systems."
+    image="/previews/styling/pandacss.png"
+  />
+  <ResourceCard
+    title="UnoCSS"
+    url="https://unocss.dev"
+    tags={['Atomic CSS', 'On-Demand', 'Presets']}
+    description="Instant on-demand atomic CSS engine with zero core utilities, preset-driven rules, attributify mode, and pure CSS icons."
+    image="/previews/styling/unocss.png"
+  />
+  <ResourceCard
+    title="StyleX"
+    url="https://stylexjs.com"
+    tags={['Meta', 'Atomic JS', 'Deterministic']}
+    description="Compile-time CSS-in-JS system from Meta that extracts JS style objects into collision-free atomic stylesheets."
+    image="/previews/styling/stylex.png"
+  />
+  <ResourceCard
+    title="Vanilla Extract"
+    url="https://vanilla-extract.style"
+    tags={['.css.ts', 'Zero-Runtime', 'Theming']}
+    description="Zero-runtime stylesheets in TypeScript generating static CSS at build time with type-safe tokens and multi-theme support."
+    image="/previews/styling/vanillaextract.png"
+  />
+</ResourceGrid>
 
 <Callout type="tip">
 Tailwind v4 is fully supported in this project with `@tailwindcss/turbopack` and native `@theme`.
 </Callout>
-
-### Class Variance Authority (CVA)
-- **Website:** [cva.style](https://cva.style)
-- **Purpose:** Type-safe variant management for components (e.g. `variant="outline"`, `size="sm"`).
-- **Pairs With:** `tailwind-merge` and `clsx` for conflict-free class composition.
-
-### Panda CSS
-- **Website:** [panda-css.com](https://panda-css.com)
-- **Purpose:** Universal, zero-runtime CSS-in-JS with full type safety and recipe systems.

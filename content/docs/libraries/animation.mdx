@@ -3,39 +3,37 @@ title: Animation
 description: Physics-based animation libraries and gesture engines for modern web apps.
 ---
 
-# Animation & Micro-interactions
-
 Delightful animations make web interfaces feel responsive and tactile without sacrificing performance.
 
 ## Recommended Libraries
 
-### Motion (formerly Framer Motion)
-- **Website:** [motion.dev](https://motion.dev)
-- **Ecosystem:** React & Vanilla JavaScript.
-- **Best For:** Layout animations, drag gestures, scroll-linked animations, and exit animations.
-- **Key Feature:** Declarative `animate`, `whileHover`, `whileTap`, and `<AnimatePresence>`.
-
-```tsx
-import * as motion from "motion/react-client";
-
-export function FadeButton() {
-  return (
-    <motion.button
-      whileHover={{ scale: 1.05 }}
-      whileTap={{ scale: 0.95 }}
-      className="px-4 py-2 bg-blue-600 text-white rounded-lg"
-    >
-      Click Me
-    </motion.button>
-  );
-}
-```
-
-### GSAP (GreenSock)
-- **Website:** [gsap.com](https://gsap.com)
-- **Best For:** Complex timelines, SVG morphing, canvas/WebGL manipulation, and high-performance scroll triggers.
-- **Key Plugin:** `ScrollTrigger`.
-
-### AutoAnimate
-- **Website:** [auto-animate.formkit.com](https://auto-animate.formkit.com)
-- **Best For:** Zero-config animations for list re-ordering, additions, and deletions with just one line of code.
+<ResourceGrid>
+  <ResourceCard
+    title="Motion"
+    url="https://motion.dev"
+    tags={["React", "Vue", "JavaScript"]}
+    description="Physics-driven animation library (formerly Framer Motion) for layout transitions, scroll-linked motion, and gestures."
+    image="/previews/animation/motion.png"
+  />
+  <ResourceCard
+    title="GSAP"
+    url="https://gsap.com"
+    tags={["Timelines", "ScrollTrigger", "SVG"]}
+    description="High-performance JavaScript animation engine for complex timelines, SVG morphing, canvas/WebGL, and scroll triggers."
+    image="/previews/animation/gsap.png"
+  />
+  <ResourceCard
+    title="AutoAnimate"
+    url="https://auto-animate.formkit.com"
+    tags={["Zero-Config", "React / Vue", "1 Line"]}
+    description="Drop-in animation utility that smoothly animates list additions, deletions, and re-ordering with one line of code."
+    image="/previews/animation/autoanimate.png"
+  />
+  <ResourceCard
+    title="Anime.js"
+    url="https://animejs.com"
+    tags={["Lightweight", "WAAPI", "CSS & SVG"]}
+    description="Fast, modular JavaScript animation engine with timeline sequencing, stagger helpers, and SVG path motion."
+    image="/previews/animation/animejs.png"
+  />
+</ResourceGrid>

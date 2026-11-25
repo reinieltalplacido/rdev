@@ -3,27 +3,70 @@ title: Cheat Sheets
 description: Syntax cheat sheets for TypeScript, CSS Grid, Flexbox, Git, and Regex.
 ---
 
-# Cheat Sheets & Quick Reference
-
 Quick reference sheets save mental overhead when working with complex syntaxes and CLI flags.
 
 ## Top Cheat Sheet Hubs
 
-### Devhints (Rico's Cheatsheets)
-- **Website:** [devhints.io](https://devhints.io)
-- **Covers:** Bash, Git, React, ES6, Vim, Docker, and Markdown in clean, one-page cheat sheets.
-
-### QuickRef.me
-- **Website:** [quickref.me](https://quickref.me)
-- **Covers:** Interactive cheat sheets for programming languages, database queries, and keyboard shortcuts.
-
-### OverAPI
-- **Website:** [overapi.com](https://overapi.com)
-- **Focus:** Massive index of cheat sheets for Python, JavaScript, CSS, Git, and SQL.
+<ResourceGrid>
+  <ResourceCard
+    title="Devhints"
+    url="https://devhints.io"
+    tags={['Bash', 'Git', 'React & Vim']}
+    description="Rico's collection of clean, one-page cheat sheets covering Bash, Git, React, Docker, Vim, and CLI essentials."
+    image="/previews/cheatsheets/devhints.png"
+  />
+  <ResourceCard
+    title="QuickRef.me"
+    url="https://quickref.me"
+    tags={['Searchable', 'Languages', 'Shortcuts']}
+    description="Fast, searchable quick-reference cheat sheets for programming languages, SQL queries, Linux tools, and editor shortcuts."
+    image="/previews/cheatsheets/quickref.png"
+  />
+  <ResourceCard
+    title="OverAPI"
+    url="https://overapi.com"
+    tags={['Index', 'Python / JS / CSS', 'SQL']}
+    description="Massive single-page index of syntax references for JavaScript, Python, CSS, Git, PHP, and database queries."
+    image="/previews/cheatsheets/overapi.png"
+  />
+  <ResourceCard
+    title="DevDocs"
+    url="https://devdocs.io"
+    tags={['Offline Ready', 'Unified Search', 'APIs']}
+    description="Combines hundreds of developer API references into a fast, keyboard-first interface with fuzzy search and offline mode."
+    image="/previews/cheatsheets/devdocs.png"
+  />
+</ResourceGrid>
 
 ## Specialized References
 
-- **[TypeScript Cheatsheets](https://react-typescript-cheatsheet.netlify.app):** Community-maintained guide for typing React components, hooks, and context.
-- **[CSS-Tricks Flexbox Guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox):** The visual bible for `justify-content`, `align-items`, and `flex-grow`.
-- **[CSS-Tricks Grid Guide](https://css-tricks.com/snippets/css/complete-guide-grid):** The visual guide to CSS Grid properties and grid templates.
-- **[Regex101](https://regex101.com):** Regular expression tester with real-time explanation and regex debugger.
+<ResourceGrid>
+  <ResourceCard
+    title="React TypeScript Cheatsheet"
+    url="https://react-typescript-cheatsheet.netlify.app"
+    tags={['React', 'TypeScript', 'Hooks & Props']}
+    description="Community-maintained reference for typing React components, hooks, context, refs, and event handlers cleanly."
+    image="/previews/cheatsheets/ts-cheatsheet.png"
+  />
+  <ResourceCard
+    title="CSS-Tricks Flexbox Guide"
+    url="https://css-tricks.com/snippets/css/a-guide-to-flexbox"
+    tags={['CSS', 'Flexbox', 'Visual Guide']}
+    description="Visual reference covering flex containers, alignment axes, justify-content, align-items, and sizing rules."
+    image="/previews/cheatsheets/flexbox.png"
+  />
+  <ResourceCard
+    title="CSS-Tricks Grid Guide"
+    url="https://css-tricks.com/snippets/css/complete-guide-grid"
+    tags={['CSS', 'Grid Layout', 'Visual Guide']}
+    description="Complete visual guide to CSS Grid tracks, template areas, auto-placement, and responsive grid alignment."
+    image="/previews/cheatsheets/css-grid.png"
+  />
+  <ResourceCard
+    title="Regex101"
+    url="https://regex101.com"
+    tags={['Regex', 'Live Debugger', 'JS / PCRE']}
+    description="Interactive regular expression tester with real-time token explanations, match highlighting, and performance debugging."
+    image="/previews/cheatsheets/regex101.png"
+  />
+</ResourceGrid>

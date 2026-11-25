@@ -3,17 +3,56 @@ title: Utilities
 description: Web inspection, API testing, bundle analyzers, and development helpers.
 ---
 
-# Developer Utilities & Tooling
-
-Speed up daily development workflows with purpose-built utilities.
+Speed up daily development workflows with purpose-built API, formatting, and validation utilities.
 
 ## API & Network Tools
 
-- **[Hoppscotch](https://hoppscotch.io):** Lightweight, open-source web-based API testing client.
-- **[Bruno](https://www.usebruno.com):** Git-friendly desktop API client storing collections in plain text files.
-- **[MSW (Mock Service Worker)](https://mswjs.io):** Seamless API mocking at the network level for unit testing and frontend development.
+<ResourceGrid>
+  <ResourceCard
+    title="Hoppscotch"
+    url="https://hoppscotch.io"
+    tags={["API Client", "Web & CLI", "Open Source"]}
+    description="Lightweight, open-source API development ecosystem for testing REST, GraphQL, and WebSocket endpoints."
+    image="/previews/utilities/hoppscotch.png"
+  />
+  <ResourceCard
+    title="Bruno"
+    url="https://www.usebruno.com"
+    tags={["Git-Friendly", "Offline", "Open Source"]}
+    description="Fast, Git-friendly desktop API client that stores collections directly as plain-text files in your repository."
+    image="/previews/utilities/bruno.png"
+  />
+  <ResourceCard
+    title="MSW (Mock Service Worker)"
+    url="https://mswjs.io"
+    tags={["API Mocking", "Service Worker", "Tests & Dev"]}
+    description="Network-level API mocking library that intercepts requests cleanly across browser development and Node tests."
+    image="/previews/utilities/msw.png"
+  />
+</ResourceGrid>
 
-## Formatting & Code Quality
+## Formatting, Validation & URL State
 
-- **[Biome](https://biomejs.dev):** Fast formatter and linter for JavaScript, TypeScript, and JSON, written in Rust.
-- **[Zod](https://zod.dev):** TypeScript-first schema declaration and validation with static type inference.
+<ResourceGrid>
+  <ResourceCard
+    title="Biome"
+    url="https://biomejs.dev"
+    tags={["Rust", "Linter & Formatter", "Zero Config"]}
+    description="Blazing-fast toolchain for formatting and linting JavaScript, TypeScript, JSX, CSS, and JSON in one binary."
+    image="/previews/utilities/biome.png"
+  />
+  <ResourceCard
+    title="Zod"
+    url="https://zod.dev"
+    tags={["TypeScript", "Schema Validation", "Inference"]}
+    description="TypeScript-first schema declaration and runtime validation library with static type inference out of the box."
+    image="/previews/utilities/zod.png"
+  />
+  <ResourceCard
+    title="nuqs"
+    url="https://nuqs.dev"
+    tags={["Search Params", "Next.js", "Type-Safe"]}
+    description="Type-safe URL search parameter state manager for React, Next.js App Router, and Remix."
+    image="/previews/utilities/nuqs.png"
+  />
+</ResourceGrid>

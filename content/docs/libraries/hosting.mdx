@@ -3,20 +3,37 @@ title: Hosting
 description: Cloud hosting platforms, edge computing, and static site deployment.
 ---
 
-# Hosting & Deployment
+Ship modern web applications with automated Git deployments, global edge caching, and serverless compute.
 
-Ship modern web applications with automated CI/CD and edge caching.
+## Cloud & Edge Platforms
 
-## Platforms
-
-### Vercel
-- **Website:** [vercel.com](https://vercel.com)
-- Native host for Next.js with automatic preview deployments, Edge Middleware, and Serverless Functions.
-
-### Cloudflare Workers & Pages
-- **Website:** [pages.cloudflare.com](https://pages.cloudflare.com)
-- Global edge deployment with zero cold starts and generous free tier.
-
-### Netlify
-- **Website:** [www.netlify.com](https://www.netlify.com)
-- Automated Git workflows, deploy previews, serverless functions, and form handling.
+<ResourceGrid>
+  <ResourceCard
+    title="Vercel"
+    url="https://vercel.com"
+    tags={["Next.js", "Edge Network", "Preview URLs"]}
+    description="Native hosting platform for Next.js with instant Git preview deployments, Edge Middleware, and serverless functions."
+    image="/previews/hosting/vercel.png"
+  />
+  <ResourceCard
+    title="Cloudflare Workers & Pages"
+    url="https://pages.cloudflare.com"
+    tags={["Edge Compute", "Zero Cold Starts", "Global CDN"]}
+    description="Global edge hosting and serverless platform with fast cold starts, KV/R2 storage, and generous free tier."
+    image="/previews/hosting/cloudflare.png"
+  />
+  <ResourceCard
+    title="Netlify"
+    url="https://www.netlify.com"
+    tags={["Git Workflows", "Deploy Previews", "Edge Functions"]}
+    description="Modern web deployment platform featuring automated CI/CD previews, serverless functions, and form handling."
+    image="/previews/hosting/netlify.png"
+  />
+  <ResourceCard
+    title="Railway"
+    url="https://railway.com"
+    tags={["Full-Stack", "Databases", "Containers"]}
+    description="Infrastructure platform for deploying full-stack web services, background workers, and managed databases in minutes."
+    image="/previews/hosting/railway.png"
+  />
+</ResourceGrid>

@@ -20,14 +20,17 @@ import {
   Boxes,
   Bot,
   CheckCheck,
-  Sparkles,
+  Shapes,
   Type,
   BookOpen,
   Map,
   FileText,
   Newspaper,
   Headphones,
+  Award,
+  Globe,
 } from 'lucide-react';
+import { PUBLIC_APIS } from '@/lib/public-apis';
 
 const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
   // Libraries
@@ -40,44 +43,48 @@ const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
   '/docs/libraries/databases': Database,
   '/docs/libraries/auth': ShieldCheck,
   '/docs/libraries/ai-tools': Bot,
+  '/docs/libraries/public-apis': Globe,
   '/docs/libraries/utilities': Wrench,
   '/docs/libraries/testing': CheckCheck,
   '/docs/libraries/hosting': Cloud,
 
   // Resources
   '/docs/resources': Compass,
-  '/docs/resources/design-inspiration': Sparkles,
+  '/docs/resources/design-inspiration': Shapes,
   '/docs/resources/colors-and-palettes': Palette,
   '/docs/resources/typography-and-fonts': Type,
   '/docs/resources/cheatsheets': BookOpen,
   '/docs/resources/developer-roadmaps': Map,
   '/docs/resources/official-docs': FileText,
+  '/docs/resources/certifications': Award,
   '/docs/resources/blogs-and-newsletters': Newspaper,
   '/docs/resources/podcasts': Headphones,
 };
 
 const COUNT_MAP: Record<string, string> = {
   // Libraries counts
-  '/docs/libraries/ui-libraries': '5',
-  '/docs/libraries/styling': '3',
-  '/docs/libraries/animation': '3',
+  '/docs/libraries/ui-libraries': '10',
+  '/docs/libraries/styling': '6',
+  '/docs/libraries/animation': '4',
   '/docs/libraries/icons-and-assets': '6',
-  '/docs/libraries/state-management': '3',
+  '/docs/libraries/state-management': '4',
   '/docs/libraries/databases': '4',
-  '/docs/libraries/auth': '3',
-  '/docs/libraries/ai-tools': '3',
-  '/docs/libraries/utilities': '5',
-  '/docs/libraries/testing': '3',
-  '/docs/libraries/hosting': '3',
+  '/docs/libraries/auth': '4',
+  '/docs/libraries/ai-tools': '4',
+  '/docs/libraries/public-apis': String(PUBLIC_APIS.length),
+  '/docs/libraries/utilities': '6',
+  '/docs/libraries/testing': '4',
+  '/docs/libraries/hosting': '4',
 
   // Resources counts
   '/docs/resources/design-inspiration': '6',
-  '/docs/resources/colors-and-palettes': '5',
-  '/docs/resources/typography-and-fonts': '5',
-  '/docs/resources/cheatsheets': '7',
+  '/docs/resources/colors-and-palettes': '6',
+  '/docs/resources/typography-and-fonts': '6',
+  '/docs/resources/cheatsheets': '8',
   '/docs/resources/developer-roadmaps': '4',
-  '/docs/resources/official-docs': '7',
-  '/docs/resources/blogs-and-newsletters': '7',
+  '/docs/resources/official-docs': '8',
+  '/docs/resources/certifications': '8',
+  '/docs/resources/blogs-and-newsletters': '8',
   '/docs/resources/podcasts': '4',
 };
 

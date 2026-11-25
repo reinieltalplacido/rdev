@@ -5,32 +5,82 @@ description: High-quality, accessible UI component systems and design frameworks
 
 import { Callout } from 'fumadocs-ui/components/callout';
 
-# UI Libraries & Design Systems
-
 Choosing the right UI foundation speeds up development while ensuring accessibility and polished aesthetics.
 
 ## Component Libraries
 
-### shadcn/ui
-- **Website:** [ui.shadcn.com](https://ui.shadcn.com)
-- **Model:** Copy-paste components built on Radix UI and Tailwind CSS.
-- **Highlights:** Full code ownership, zero runtime overhead, highly customizable with CSS variables and Tailwind v4.
-- **Command:** `npx shadcn@latest init`
-
-### Radix Primitives
-- **Website:** [www.radix-ui.com/primitives](https://www.radix-ui.com/primitives)
-- **Model:** Unstyled, accessible UI components for React.
-- **Highlights:** Handles WAI-ARIA compliance, focus trapping, keyboard navigation, and portal rendering.
-
-### Aceternity UI
-- **Website:** [ui.aceternity.com](https://ui.aceternity.com)
-- **Model:** Copy-paste animated modern components.
-- **Highlights:** Great for hero sections, gradient cards, glowing borders, and particle effects.
-
-### Magic UI
-- **Website:** [magicui.design](https://magicui.design)
-- **Model:** 50+ animated components built with React, Typescript, Tailwind CSS, and Framer Motion.
-- **Highlights:** Bento grids, animated beams, dock bars, and interactive widgets.
+<ResourceGrid>
+  <ResourceCard
+    title="shadcn/ui"
+    url="https://ui.shadcn.com"
+    tags={['React', 'Radix UI', 'Tailwind v4']}
+    description="Copy-paste components with full code ownership, zero runtime overhead, and customizable CSS variable tokens."
+    image="/previews/ui-libraries/shadcn.png"
+  />
+  <ResourceCard
+    title="Radix Primitives"
+    url="https://www.radix-ui.com/primitives"
+    tags={['WAI-ARIA', 'Focus Trapping', 'Primitives']}
+    description="Unstyled, accessible UI primitives for React handling keyboard navigation, portals, and screen reader semantics."
+    image="/previews/ui-libraries/radix.png"
+  />
+  <ResourceCard
+    title="Base UI"
+    url="https://base-ui.com"
+    tags={['Unstyled', 'React', 'MUI & Radix']}
+    description="Unstyled React UI components from the creators of Radix, Floating UI, and Material UI built for full styling flexibility."
+    image="/previews/ui-libraries/baseui.png"
+  />
+  <ResourceCard
+    title="React Aria"
+    url="https://react-aria.adobe.com"
+    tags={['Adobe', 'Accessibility', 'i18n']}
+    description="Over 50 unstyled Adobe components with adaptive interactions, screen reader support, and internationalization built in."
+    image="/previews/ui-libraries/reactaria.png"
+  />
+  <ResourceCard
+    title="Ark UI"
+    url="https://ark-ui.com"
+    tags={['Headless', 'React / Vue / Solid', 'Zag.js']}
+    description="State-machine driven headless UI library with 45+ accessible components across React, Vue, Solid, and Svelte."
+    image="/previews/ui-libraries/arkui.png"
+  />
+  <ResourceCard
+    title="HeroUI"
+    url="https://www.heroui.com"
+    tags={['Tailwind CSS', 'React Aria', 'Themeable']}
+    description="Pre-styled React component library built on Tailwind CSS and React Aria with rich dark mode support and customization."
+    image="/previews/ui-libraries/heroui.png"
+  />
+  <ResourceCard
+    title="Aceternity UI"
+    url="https://ui.aceternity.com"
+    tags={['Tailwind', 'Motion', 'Landing Pages']}
+    description="Copy-paste modern showcase components built for hero sections, glowing borders, spotlight cards, and interactive visuals."
+    image="/previews/ui-libraries/aceternity.png"
+  />
+  <ResourceCard
+    title="Magic UI"
+    url="https://magicui.design"
+    tags={['TypeScript', 'Bento Grids', 'Motion']}
+    description="Animated React and Tailwind CSS building blocks including bento grids, animated beams, dock bars, and interactive widgets."
+    image="/previews/ui-libraries/magicui.png"
+  />
+  <ResourceCard
+    title="React Bits"
+    url="https://reactbits.dev"
+    tags={['React', 'Text & BG FX', 'Open Source']}
+    description="Over 200 animated React components, interactive text effects, custom cursors, and WebGL/CSS backgrounds in TS or JS."
+    image="/previews/ui-libraries/reactbits.png"
+  />
+  <ResourceCard
+    title="Vue Bits"
+    url="https://vue-bits.dev"
+    tags={['Vue 3', 'Animations', 'Tailwind CSS']}
+    description="Official Vue 3 port of React Bits featuring 200+ animated components, text effects, and customizable backgrounds."
+    image="/previews/ui-libraries/vuebits.png"
+  />
+</ResourceGrid>
 
 <Callout type="info">
 Remember to align your component choice with design token systems rather than mixing conflicting design styles.

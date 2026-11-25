@@ -3,19 +3,70 @@ title: Official Docs
 description: Fast links to official documentation for core frameworks, runtimes, and languages.
 ---
 
-# Official Documentation Hub
-
 Bookmark-ready links to the authoritative documentation for everyday web development.
 
-## Core Frameworks & Libraries
+## Core Frameworks & Languages
 
-- **[React 19 Documentation](https://react.dev):** Official docs with interactive sandboxes and deep dives on React Server Components, Actions, and Hooks.
-- **[Next.js Documentation](https://nextjs.org/docs):** App Router, Server Actions, Dynamic Rendering, Turbopack, and Middleware.
-- **[Tailwind CSS v4](https://tailwindcss.com/docs):** CSS-first `@theme` configuration, utility classes, and variant systems.
-- **[TypeScript Handbook](https://www.typescriptlang.org/docs):** Language specification, utility types (`Omit`, `Pick`, `Record`), and generics.
+<ResourceGrid>
+  <ResourceCard
+    title="React 19 Documentation"
+    url="https://react.dev"
+    tags={['React 19', 'Server Components', 'Hooks']}
+    description="Official React docs with interactive sandboxes and deep dives on Server Components, Actions, and Hooks."
+    image="/previews/official-docs/react.png"
+  />
+  <ResourceCard
+    title="Next.js Documentation"
+    url="https://nextjs.org/docs"
+    tags={['App Router', 'Turbopack', 'Full-Stack']}
+    description="Official Next.js docs covering App Router, Server Actions, caching, partial prerendering, and middleware."
+    image="/previews/official-docs/nextjs.png"
+  />
+  <ResourceCard
+    title="Tailwind CSS v4"
+    url="https://tailwindcss.com/docs"
+    tags={['CSS-First', '@theme', 'Utilities']}
+    description="Official Tailwind CSS reference covering @theme directives, utility classes, responsive design, and variants."
+    image="/previews/official-docs/tailwind-docs.png"
+  />
+  <ResourceCard
+    title="TypeScript Handbook"
+    url="https://www.typescriptlang.org/docs"
+    tags={['Type System', 'Generics', 'Utility Types']}
+    description="Official TypeScript language reference covering narrowing, generics, mapped types, and tsconfig options."
+    image="/previews/official-docs/typescript.png"
+  />
+</ResourceGrid>
 
-## Web Standards & Specifications
+## Web Standards & Runtimes
 
-- **[MDN Web Docs](https://developer.mozilla.org):** Comprehensive reference for Web APIs, DOM manipulation, HTTP headers, and CSS selectors.
-- **[Can I Use](https://caniuse.com):** Browser support tables for modern HTML5, CSS3, and JavaScript features.
-- **[W3C Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag):** Accessibility standards for building inclusive web applications.
+<ResourceGrid>
+  <ResourceCard
+    title="MDN Web Docs"
+    url="https://developer.mozilla.org"
+    tags={['HTML / CSS / JS', 'Web APIs', 'HTTP']}
+    description="Comprehensive reference for Web APIs, DOM manipulation, HTTP headers, CSS selectors, and browser standards."
+    image="/previews/official-docs/mdn.png"
+  />
+  <ResourceCard
+    title="Can I Use"
+    url="https://caniuse.com"
+    tags={['Compatibility', 'Browsers', 'Web Features']}
+    description="Up-to-date browser support tables for modern HTML5, CSS, and JavaScript platform APIs."
+    image="/previews/official-docs/caniuse.png"
+  />
+  <ResourceCard
+    title="W3C WCAG"
+    url="https://www.w3.org/WAI/standards-guidelines/wcag"
+    tags={['Accessibility', 'A11y', 'W3C Standard']}
+    description="Official Web Content Accessibility Guidelines for building inclusive, keyboard-friendly, WCAG-compliant interfaces."
+    image="/previews/official-docs/wcag.png"
+  />
+  <ResourceCard
+    title="Node.js Documentation"
+    url="https://nodejs.org/docs/latest/api/"
+    tags={['Runtime', 'Core APIs', 'ESM']}
+    description="Official Node.js API documentation covering filesystem, streams, crypto, worker threads, and test runner."
+    image="/previews/official-docs/nodejs.png"
+  />
+</ResourceGrid>

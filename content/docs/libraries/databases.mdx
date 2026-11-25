@@ -3,35 +3,44 @@ title: Databases
 description: Serverless SQL databases, schema migrations, and type-safe ORMs.
 ---
 
-import { Callout } from 'fumadocs-ui/components/callout';
+import { Callout } from "fumadocs-ui/components/callout";
 
-# Databases & ORMs
+Modern web development favors type-safe query builders and serverless databases that scale to zero and branch like Git.
 
-Modern web development favors type-safe query builders and serverless databases that scale to zero and branch like git.
+## Serverless Postgres & ORMs
 
-## Serverless Postgres & Cloud Databases
-
-### Neon
-- **Website:** [neon.tech](https://neon.tech)
-- **Model:** Serverless Postgres with instant branching, connection pooling, and autoscaling.
-- **Features:** Branching per pull request, zero-copy databases, Neon Auth, and Neon Realtime.
+<ResourceGrid>
+  <ResourceCard
+    title="Neon"
+    url="https://neon.tech"
+    tags={["Serverless Postgres", "Branching", "Scale to Zero"]}
+    description="Serverless Postgres with instant copy-on-write database branching per PR, connection pooling, and autoscaling."
+    image="/previews/databases/neon.png"
+  />
+  <ResourceCard
+    title="Supabase"
+    url="https://supabase.com"
+    tags={["Postgres", "Realtime", "Storage"]}
+    description="Open-source backend platform powered by Postgres with built-in Auth, Realtime subscriptions, and Storage."
+    image="/previews/databases/supabase.png"
+  />
+  <ResourceCard
+    title="Drizzle ORM"
+    url="https://orm.drizzle.team"
+    tags={["TypeScript ORM", "SQL-Like", "Zero Deps"]}
+    description="Lightweight, headless TypeScript ORM with SQL-first syntax, zero dependencies, and serverless driver support."
+    image="/previews/databases/drizzle.png"
+  />
+  <ResourceCard
+    title="Prisma"
+    url="https://www.prisma.io"
+    tags={["Schema-First", "Migrations", "Type-Safe"]}
+    description="Schema-first ORM with declarative data modeling, automated migrations, and an auto-generated TypeScript client."
+    image="/previews/databases/prisma.png"
+  />
+</ResourceGrid>
 
 <Callout type="tip">
-Use database branching to test schema migrations safely in isolated preview environments.
+  Use database branching to test schema migrations safely in isolated preview
+  environments.
 </Callout>
-
-### Supabase
-- **Website:** [supabase.com](https://supabase.com)
-- **Model:** Open-source Firebase alternative powered by Postgres.
-- **Includes:** Database, Auth, Realtime, Storage, and Edge Functions.
-
-## Type-Safe ORMs & Query Builders
-
-### Drizzle ORM
-- **Website:** [orm.drizzle.team](https://orm.drizzle.team)
-- **Philosophy:** If you know SQL, you know Drizzle. Lightweight, zero dependencies, lightning fast.
-- **Command:** `npm install drizzle-orm @neondatabase/serverless`
-
-### Prisma
-- **Website:** [www.prisma.io](https://www.prisma.io)
-- **Philosophy:** Schema-first modeling with auto-generated client and type safety across relations.

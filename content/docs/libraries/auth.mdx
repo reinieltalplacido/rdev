@@ -3,23 +3,37 @@ title: Authentication
 description: Secure session management, OAuth providers, and identity solutions.
 ---
 
-# Authentication & Identity
-
 Reliable authentication handles passwordless login, social OAuth, MFA, and organization RBAC.
 
-## Solutions
+## Authentication & Identity
 
-### Better Auth
-- **Website:** [www.better-auth.com](https://www.better-auth.com)
-- **Model:** Framework-agnostic TypeScript auth library for modern web frameworks.
-- **Features:** 2FA, passkeys, multi-tenant organizations, email/password, and social logins.
-- **Why Developers Love It:** Self-hostable, no vendor lock-in, fully typed database adapter support.
-
-### Clerk
-- **Website:** [clerk.com](https://clerk.com)
-- **Model:** Managed user management and authentication service.
-- **Features:** Pre-built `<SignIn />` and `<UserProfile />` components with seamless Next.js App Router integration.
-
-### Auth.js (NextAuth)
-- **Website:** [authjs.dev](https://authjs.dev)
-- **Model:** Open-source authentication library with dozens of OAuth provider presets.
+<ResourceGrid>
+  <ResourceCard
+    title="Better Auth"
+    url="https://www.better-auth.com"
+    tags={["TypeScript", "Self-Hosted", "Plugins"]}
+    description="Comprehensive, framework-agnostic TypeScript auth library with built-in 2FA, passkeys, and multi-tenant organizations."
+    image="/previews/auth/better-auth.png"
+  />
+  <ResourceCard
+    title="Clerk"
+    url="https://clerk.com"
+    tags={["Managed Auth", "Pre-Built UI", "Next.js"]}
+    description="Complete user management platform offering drop-in SignIn and UserProfile components and session middleware."
+    image="/previews/auth/clerk.png"
+  />
+  <ResourceCard
+    title="Auth.js"
+    url="https://authjs.dev"
+    tags={["Open Source", "OAuth Presets", "Edge Ready"]}
+    description="Open-source web authentication library (formerly NextAuth) with dozens of built-in OAuth provider presets."
+    image="/previews/auth/authjs.png"
+  />
+  <ResourceCard
+    title="WorkOS"
+    url="https://workos.com"
+    tags={["Enterprise SSO", "SCIM", "AuthKit"]}
+    description="Developer-first platform for adding enterprise SAML SSO, directory sync, audit logs, and AuthKit to B2B apps."
+    image="/previews/auth/workos.png"
+  />
+</ResourceGrid>

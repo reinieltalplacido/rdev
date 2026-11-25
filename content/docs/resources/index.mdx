@@ -3,19 +3,91 @@ title: Overview
 description: Curated web inspiration, design palettes, font pairings, cheat sheets, and official documentation.
 ---
 
-import { Card, Cards } from 'fumadocs-ui/components/card';
+Discover curated external websites, design galleries, color utilities, cheat sheets, certifications, and learning roadmaps to level up your web craft.
 
-# Web Developer Resources Hub
+## Design
 
-Discover curated external websites, design galleries, color utilities, cheatsheets, and learning roadmaps to level up your web craft.
+<CategoryGrid columns={3}>
+  <CategoryCard
+    icon="sparkles"
+    title="Design Inspiration"
+    href="/docs/resources/design-inspiration"
+    count={6}
+    description="Modern landing pages, minimal galleries, bento layouts, and motion showcases."
+    highlights="Godly · Mobbin · Minimal Gallery · Awwwards"
+  />
+  <CategoryCard
+    icon="palette"
+    title="Colors & Palettes"
+    href="/docs/resources/colors-and-palettes"
+    count={6}
+    description="Palette generators, real-time UI previewers, and perceptual OKLCH color scales."
+    highlights="Coolors · Realtime Colors · OKLCH · Radix Colors"
+  />
+  <CategoryCard
+    icon="type"
+    title="Typography & Fonts"
+    href="/docs/resources/typography-and-fonts"
+    count={6}
+    description="Open-source display fonts, pairings, type foundries, and self-hosted font stacks."
+    highlights="Fontshare · Google Fonts · Typewolf · Fontjoy"
+  />
+</CategoryGrid>
 
-<Cards>
-  <Card title="Design & Inspiration" href="/docs/resources/design-inspiration" description="Godly, Mobbin, Land-book, Awwwards, and modern web design showcases." />
-  <Card title="Colors & Palettes" href="/docs/resources/colors-and-palettes" description="Coolors, Realtime Colors, Happy Hues, and OKLCH color pickers." />
-  <Card title="Typography & Fonts" href="/docs/resources/typography-and-fonts" description="Fontshare, Typewolf, Google Fonts, and modern CSS font stacks." />
-  <Card title="Cheat Sheets" href="/docs/resources/cheatsheets" description="TypeScript, CSS Grid/Flexbox, Regex, Git, and syntax cheat sheets." />
-  <Card title="Developer Roadmaps" href="/docs/resources/developer-roadmaps" description="roadmap.sh, Patterns.dev, web.dev performance & accessibility guides." />
-  <Card title="Official Docs Hub" href="/docs/resources/official-docs" description="Direct links to React 19, Next.js 16, Tailwind, and MDN references." />
-  <Card title="Blogs & Newsletters" href="/docs/resources/blogs-and-newsletters" description="Josh Comeau, Lee Robinson, Bytes.dev, and weekly frontend roundups." />
-  <Card title="Podcasts & Media" href="/docs/resources/podcasts" description="Syntax.fm, The Changelog, and Frontend Happy Hour episodes." />
-</Cards>
+## Guides
+
+<CategoryGrid columns={2}>
+  <CategoryCard
+    icon="book"
+    title="Cheat Sheets"
+    href="/docs/resources/cheatsheets"
+    count={8}
+    description="Quick-reference guides for TypeScript, CSS Grid/Flexbox, Git, Regex, and Bash."
+    highlights="Devhints · QuickRef.me · DevDocs · Regex101"
+  />
+  <CategoryCard
+    icon="map"
+    title="Roadmaps"
+    href="/docs/resources/developer-roadmaps"
+    count={4}
+    description="Interactive role roadmaps, web performance guides, and modern JavaScript paths."
+    highlights="roadmap.sh · JavaScript.info · web.dev · MDN"
+  />
+  <CategoryCard
+    icon="fileText"
+    title="Official Docs"
+    href="/docs/resources/official-docs"
+    count={8}
+    description="Direct authoritative references for React 19, Next.js 16, Tailwind CSS, Node.js, and MDN."
+    highlights="React · Next.js · Tailwind · TypeScript · MDN"
+  />
+  <CategoryCard
+    icon="award"
+    title="Certifications"
+    href="/docs/resources/certifications"
+    count={8}
+    description="Free developer certifications, open-source curricula, and interactive lab credentials."
+    highlights="freeCodeCamp · CS50 · Full Stack Open · Microsoft"
+  />
+</CategoryGrid>
+
+## Media
+
+<CategoryGrid columns={2}>
+  <CategoryCard
+    icon="newspaper"
+    title="Blogs & News"
+    href="/docs/resources/blogs-and-newsletters"
+    count={8}
+    description="Interactive engineering deep dives and weekly frontend/JavaScript email roundups."
+    highlights="Josh Comeau · Lee Robinson · Bytes.dev · JS Weekly"
+  />
+  <CategoryCard
+    icon="headphones"
+    title="Podcasts"
+    href="/docs/resources/podcasts"
+    count={4}
+    description="Web engineering podcasts covering CSS, full-stack systems, and open-source tools."
+    highlights="Syntax.fm · The Changelog · Frontend Happy Hour"
+  />
+</CategoryGrid>

@@ -3,37 +3,37 @@ title: State Management
 description: Client store solutions, reactive caches, and server synchronization libraries.
 ---
 
-# State Management & Data Fetching
-
 Keep UI state predictable and server data synchronized without boilerplate.
 
-## Client State
+## Client & Server State
 
-### Zustand
-- **Website:** [zustand.docs.pmnd.rs](https://zustand.docs.pmnd.rs)
-- **Philosophy:** Minimalist, un-opinionated store with zero boilerplate and hook-based selectors.
-- **Install:** `npm install zustand`
-
-```tsx
-import { create } from 'zustand';
-
-interface BearState {
-  bears: number;
-  increase: () => void;
-}
-
-export const useBearStore = create<BearState>((set) => ({
-  bears: 0,
-  increase: () => set((state) => ({ bears: state.bears + 1 })),
-}));
-```
-
-### Jotai
-- **Website:** [jotai.org](https://jotai.org)
-- **Philosophy:** Atomic approach to state management, inspired by Recoil.
-
-## Server State & Caching
-
-### TanStack Query (React Query)
-- **Website:** [tanstack.com/query](https://tanstack.com/query)
-- **Philosophy:** Declarative async state management with automatic background refetching, caching, and mutation optimistic updates.
+<ResourceGrid>
+  <ResourceCard
+    title="Zustand"
+    url="https://zustand.docs.pmnd.rs"
+    tags={["Client Store", "Zero Boilerplate", "React"]}
+    description="Minimalist, un-opinionated React state store with hook-based selectors and zero provider wrapping."
+    image="/previews/state/zustand.png"
+  />
+  <ResourceCard
+    title="Jotai"
+    url="https://jotai.org"
+    tags={["Atomic State", "TypeScript", "Derived Atoms"]}
+    description="Primitive and flexible atomic state management for React that avoids unnecessary re-renders."
+    image="/previews/state/jotai.png"
+  />
+  <ResourceCard
+    title="TanStack Query"
+    url="https://tanstack.com/query"
+    tags={["Server Cache", "Mutations", "DevTools"]}
+    description="Declarative async state management with background refetching, pagination, caching, and optimistic updates."
+    image="/previews/state/tanstack-query.png"
+  />
+  <ResourceCard
+    title="SWR"
+    url="https://swr.vercel.app"
+    tags={["Vercel", "Stale-While-Revalidate", "Lightweight"]}
+    description="Lightweight React Hooks library for data fetching that automatically revalidates on focus and network recovery."
+    image="/previews/state/swr.png"
+  />
+</ResourceGrid>

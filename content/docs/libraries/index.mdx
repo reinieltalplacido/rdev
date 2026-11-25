@@ -3,22 +3,116 @@ title: Overview
 description: Curated web development tools, UI components, APIs, and libraries for fast, modern web building.
 ---
 
-import { Card, Cards } from 'fumadocs-ui/components/card';
+Explore the categorized directory of production-tested libraries, UI primitives, databases, and developer tooling.
 
-# Developer Libraries & Tools
+## Frontend
 
-Explore the categorized directory of production-tested libraries, UI components, databases, and development utilities.
+<CategoryGrid columns={2}>
+  <CategoryCard
+    featured
+    icon="layers"
+    title="UI Libraries"
+    href="/docs/libraries/ui-libraries"
+    count={10}
+    description="Copy-paste component systems, headless WAI-ARIA primitives, and animated UI blocks."
+    highlights="shadcn/ui · Radix · Base UI · React Aria · React Bits · Vue Bits"
+  />
+  <CategoryCard
+    icon="paintbrush"
+    title="Styling & CSS"
+    href="/docs/libraries/styling"
+    count={6}
+    description="Utility-first CSS engines, zero-runtime TypeScript stylesheets, and type-safe variants."
+    highlights="Tailwind v4 · CVA · Panda CSS · UnoCSS · StyleX"
+  />
+  <CategoryCard
+    icon="wand"
+    title="Animation"
+    href="/docs/libraries/animation"
+    count={4}
+    description="Physics-driven gesture engines, scroll timelines, and zero-config list transitions."
+    highlights="Motion · GSAP · AutoAnimate · Anime.js"
+  />
+  <CategoryCard
+    icon="palette"
+    title="Icons & Assets"
+    href="/docs/libraries/icons-and-assets"
+    count={6}
+    description="Open-source SVG icon sets, brand glyphs, illustrations, and avatar generators."
+    highlights="Lucide · Tabler · Simple Icons · Heroicons · SVGL"
+  />
+  <CategoryCard
+    icon="boxes"
+    title="State Management"
+    href="/docs/libraries/state-management"
+    count={4}
+    description="Minimal client stores, atomic state primitives, and declarative server-cache sync."
+    highlights="Zustand · Jotai · TanStack Query · SWR"
+  />
+</CategoryGrid>
 
-<Cards>
-  <Card title="UI Libraries" href="/docs/libraries/ui-libraries" description="shadcn/ui, Radix, Aceternity, Tailwind components, and design primitives." />
-  <Card title="Styling Systems" href="/docs/libraries/styling" description="Tailwind CSS v4, Panda CSS, CVA, and zero-runtime atomic CSS." />
-  <Card title="Animation & Motion" href="/docs/libraries/animation" description="Motion, Framer Motion, GSAP, and smooth micro-interactions." />
-  <Card title="Icons & Assets" href="/docs/libraries/icons-and-assets" description="SVG collections, Lucide, Tabler, illustrations, and avatar generators." />
-  <Card title="State Management" href="/docs/libraries/state-management" description="Zustand, TanStack Query, Jotai, and server-cache synchronization." />
-  <Card title="Databases & Serverless" href="/docs/libraries/databases" description="Serverless Postgres, Drizzle, Prisma, Neon, and vector storage." />
-  <Card title="Authentication" href="/docs/libraries/auth" description="Better Auth, Auth.js, Clerk, and session identity solutions." />
-  <Card title="AI & LLM Tools" href="/docs/libraries/ai-tools" description="Neon AI Gateway, Vercel AI SDK, Ollama, and agent runtimes." />
-  <Card title="Developer Utilities" href="/docs/libraries/utilities" description="API testing, mock data generators, regex checkers, and code formatters." />
-  <Card title="Testing & QA" href="/docs/libraries/testing" description="Vitest, Playwright, Testing Library, and E2E browser automation." />
-  <Card title="Hosting & Edge" href="/docs/libraries/hosting" description="Vercel, Cloudflare Pages, Netlify, and serverless edge compute." />
-</Cards>
+## Backend
+
+<CategoryGrid columns={2}>
+  <CategoryCard
+    icon="database"
+    title="Databases"
+    href="/docs/libraries/databases"
+    count={4}
+    description="Serverless Postgres, branching databases, and type-safe TypeScript ORMs."
+    highlights="Neon · Supabase · Drizzle · Prisma"
+  />
+  <CategoryCard
+    icon="shield"
+    title="Authentication"
+    href="/docs/libraries/auth"
+    count={4}
+    description="Self-hosted TypeScript auth frameworks, OAuth presets, and enterprise SSO."
+    highlights="Better Auth · Clerk · Auth.js · WorkOS"
+  />
+  <CategoryCard
+    icon="bot"
+    title="AI & LLMs"
+    href="/docs/libraries/ai-tools"
+    count={4}
+    description="Unified LLM gateways, streaming UI SDKs, and local model runtimes."
+    highlights="Neon AI · Vercel AI SDK · Ollama · OpenRouter"
+  />
+  <CategoryCard
+    icon="globe"
+    title="Public APIs"
+    href="/docs/libraries/public-apis"
+    count={168}
+    description="Searchable directory of free & public APIs with category, auth, and CORS filters."
+    highlights="Open-Meteo · PokéAPI · TMDB · CoinGecko · NASA"
+  />
+</CategoryGrid>
+
+## Tooling
+
+<CategoryGrid columns={3}>
+  <CategoryCard
+    icon="wrench"
+    title="Utilities"
+    href="/docs/libraries/utilities"
+    count={6}
+    description="API clients, network mocking, Rust formatters, URL state, and schema validation."
+    highlights="Hoppscotch · Bruno · MSW · Biome · Zod · nuqs"
+  />
+  <CategoryCard
+    icon="check"
+    title="Testing & QA"
+    href="/docs/libraries/testing"
+    count={4}
+    description="Fast Vite-powered unit runners, component workshops, and E2E automation."
+    highlights="Vitest · Playwright · Testing Library · Storybook"
+  />
+  <CategoryCard
+    icon="cloud"
+    title="Hosting"
+    href="/docs/libraries/hosting"
+    count={4}
+    description="Edge runtimes, preview deployments, containers, and cloud hosting platforms."
+    highlights="Vercel · Cloudflare · Netlify · Railway"
+  />
+</CategoryGrid>

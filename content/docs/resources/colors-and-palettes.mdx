@@ -3,30 +3,51 @@ title: Colors & Palettes
 description: Contrast checkers, palette extractors, and modern OKLCH color tools.
 ---
 
-# Colors & Palette Generators
-
 Build accessible, cohesive color palettes for light and dark modes with modern color utilities.
 
-## Palette Tools
+## Palette & Color Tools
 
-### Coolors
-- **Website:** [coolors.co](https://coolors.co)
-- **Features:** Rapid palette generation with spacebar, export to Tailwind CSS, HEX, HSL, and SVG.
-- **Key Tool:** Built-in contrast checker against WCAG guidelines.
-
-### Realtime Colors
-- **Website:** [realtimecolors.com](https://realtimecolors.com)
-- **Why It's Awesome:** Visualize your palette live on an actual website preview (hero, buttons, cards, text).
-
-### Happy Hues
-- **Website:** [www.happyhues.co](https://www.happyhues.co)
-- **Focus:** Curated color palettes with contextual explanations of where to apply background, headline, and accent colors.
-
-### OKLCH Color Picker
-- **Website:** [oklch.com](https://oklch.com)
-- **Why Modern Web Uses OKLCH:** Uniform perceived lightness across hues, avoiding the muddy yellows and overly bright blues common in RGB/HSL.
-- **Tailwind Support:** Native in Tailwind CSS v4.
-
-### ColorHunt
-- **Website:** [colorhunt.co](https://colorhunt.co)
-- **Focus:** Popular, community-curated 4-color palettes for fast project exploration.
+<ResourceGrid>
+  <ResourceCard
+    title="Coolors"
+    url="https://coolors.co"
+    tags={['Generator', 'WCAG Contrast', 'Tailwind Export']}
+    description="Fast palette generator with spacebar shuffling, built-in WCAG contrast checks, and Tailwind CSS, HEX, and SVG export."
+    image="/previews/colors/coolors.png"
+  />
+  <ResourceCard
+    title="Realtime Colors"
+    url="https://realtimecolors.com"
+    tags={['Live Preview', 'UI Mockup', 'Typography']}
+    description="Preview your background, text, primary, and accent color choices live on a complete website layout in real time."
+    image="/previews/colors/realtimecolors.png"
+  />
+  <ResourceCard
+    title="Happy Hues"
+    url="https://www.happyhues.co"
+    tags={['In Context', 'Curated', 'Color Roles']}
+    description="Curated color palettes with practical examples showing exactly where to apply background, headline, and button colors."
+    image="/previews/colors/happyhues.png"
+  />
+  <ResourceCard
+    title="OKLCH Color Picker"
+    url="https://oklch.com"
+    tags={['OKLCH', 'Perceptual', 'Tailwind v4']}
+    description="Perceptual OKLCH color picker and converter with uniform lightness across hues—matching Tailwind CSS v4's native color space."
+    image="/previews/colors/oklch.png"
+  />
+  <ResourceCard
+    title="ColorHunt"
+    url="https://colorhunt.co"
+    tags={['Community', '4-Color Sets', 'Themes']}
+    description="Community-curated collection of four-color palettes organized by mood, dark mode, pastel, and retro styles."
+    image="/previews/colors/colorhunt.png"
+  />
+  <ResourceCard
+    title="Radix Colors"
+    url="https://www.radix-ui.com/colors"
+    tags={['12-Step Scale', 'Accessible', 'Dark Mode']}
+    description="Systematic 12-step color scales crafted for UI backgrounds, borders, solid controls, and accessible high-contrast text."
+    image="/previews/colors/radixcolors.png"
+  />
+</ResourceGrid>

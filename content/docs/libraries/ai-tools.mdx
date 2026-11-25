@@ -3,27 +3,44 @@ title: AI & LLMs
 description: SDKs, model gateways, agent runtimes, and local AI tools.
 ---
 
-import { Callout } from 'fumadocs-ui/components/callout';
-
-# AI & LLM Developer Tools
+import { Callout } from "fumadocs-ui/components/callout";
 
 Integrate frontier models, vector search, and agentic workflows into your web applications.
 
-## Gateways & SDKs
+## Gateways, SDKs & Runtimes
 
-### Neon AI Gateway
-- **Website:** [neon.tech](https://neon.tech)
-- **Highlights:** One API and unified credential for routing across OpenAI, Anthropic, Gemini, and Meta models.
-- **Advantage:** Branches alongside your database so test branches don't collide with production tokens.
-
-### Vercel AI SDK
-- **Website:** [sdk.vercel.ai](https://sdk.vercel.ai)
-- **Highlights:** Unified TypeScript toolkit for streaming text, structured objects (`generateObject`), and chat interfaces in React.
+<ResourceGrid>
+  <ResourceCard
+    title="Neon AI Gateway"
+    url="https://neon.tech/docs/ai/ai-gateway"
+    tags={["Model Routing", "Branch-Scoped", "Unified API"]}
+    description="Single API and credential for routing across OpenAI, Anthropic, Gemini, and open models directly inside your Neon project."
+    image="/previews/ai/neon-ai.png"
+  />
+  <ResourceCard
+    title="Vercel AI SDK"
+    url="https://ai-sdk.dev"
+    tags={["TypeScript", "Streaming UI", "Tool Calling"]}
+    description="Unified TypeScript toolkit for streaming responses, structured object generation, and chat UIs in Next.js and React."
+    image="/previews/ai/vercel-ai.png"
+  />
+  <ResourceCard
+    title="Ollama"
+    url="https://ollama.com"
+    tags={["Local LLMs", "Privacy", "OpenAI API"]}
+    description="Run open-weight models locally or in the cloud with zero data retention and an OpenAI-compatible REST API."
+    image="/previews/ai/ollama.png"
+  />
+  <ResourceCard
+    title="OpenRouter"
+    url="https://openrouter.ai"
+    tags={["600+ Models", "Fallbacks", "Single Key"]}
+    description="Unified inference API giving one endpoint across hundreds of frontier and open-source models with automatic failovers."
+    image="/previews/ai/openrouter.png"
+  />
+</ResourceGrid>
 
 <Callout type="info">
-Use `useChat` and `useCompletion` for instant streaming UI in Next.js Server Components.
+  Use `useChat` and `useCompletion` for instant streaming UI in Next.js Server
+  Components.
 </Callout>
-
-### Ollama
-- **Website:** [ollama.com](https://ollama.com)
-- **Highlights:** Run local LLMs (Llama 3, DeepSeek, Qwen) directly on your machine with an OpenAI-compatible REST API.
