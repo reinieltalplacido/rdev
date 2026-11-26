@@ -14,7 +14,7 @@ export default function Layout({ children }: { children: ReactNode }) {
     <SidebarNavMotionProvider>
       <DocsLayout
       tree={source.pageTree}
-      githubUrl="https://github.com"
+      githubUrl="https://github.com/reinieltalplacido/rdev"
       nav={{
         title: (
           <span className="inline-flex h-7 w-[104px] items-center overflow-hidden">

@@ -1,23 +1,25 @@
 ---
 title: Rdev
-description: The ultimate catalog of developer libraries and curated web resources.
+description: Curated web libraries, AI skills, design resources, and 168 filterable public APIs.
 ---
 
-import { Card, Cards } from "fumadocs-ui/components/card";
+Welcome to Rdev. Pick one of the two core directories below or press `Ctrl+K` to jump straight to any library, resource, or API.
 
-# Rdev
-
-Welcome to the developer portal. Explore the two core pillars:
-
-<Cards>
-  <Card
-    title="📦 Libraries & Tools Directory"
+<CategoryGrid columns={2}>
+  <CategoryCard
+    icon="package"
+    title="Libraries"
     href="/docs/libraries"
-    description="Browse 40+ curated frameworks, UI component libraries, animation packages, databases, and development utilities."
+    count={62}
+    description="62 curated UI kits, CSS engines, databases, auth, AI tools, AI skills, and 168 public APIs across 13 guides."
+    highlights="UI Libraries · Styling · Databases · AI Skills · Public APIs"
   />
-  <Card
-    title="🧭 Developer Resources Hub"
+  <CategoryCard
+    icon="compass"
+    title="Resources"
     href="/docs/resources"
-    description="Discover web design inspiration galleries, color palette generators, typography pairing guides, cheat sheets, and official documentation."
+    count={58}
+    description="58 web design galleries, OKLCH color tools, font foundries, cheat sheets, roadmaps, and free certifications."
+    highlights="Design Inspiration · Colors · Typography · Official Docs · Roadmaps"
   />
-</Cards>
+</CategoryGrid>

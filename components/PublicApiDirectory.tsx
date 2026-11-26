@@ -1,13 +1,14 @@
 'use client';
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowUpRight, RotateCcw, Search, X } from 'lucide-react';
+import { ArrowUpRight, Bookmark, RotateCcw, Search, X } from 'lucide-react';
 import {
   PUBLIC_APIS,
   PUBLIC_API_CATEGORIES,
   type PublicApiAuth,
   type PublicApiCategory,
 } from '@/lib/public-apis';
+import { useSavedStack } from '@/components/SavedStackContext';
 
 type CategoryFilter = 'All' | PublicApiCategory;
 type AuthFilter = 'All' | PublicApiAuth;
@@ -54,10 +55,14 @@ function getAuthBadge(auth: PublicApiAuth): {
 
 /** Searchable, category-filterable directory of public REST/GraphQL APIs. */
 export function PublicApiDirectory() {
-  const [query, setQuery] = useState('');
+  const [query, setQuery] = useState(() => {
+    if (typeof window === 'undefined') return '';
+    return new URLSearchParams(window.location.search).get('q') ?? '';
+  });
   const [selectedCategory, setSelectedCategory] = useState<CategoryFilter>('All');
   const [selectedAuth, setSelectedAuth] = useState<AuthFilter>('All');
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const { isSaved, toggleItem } = useSavedStack();
 
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -288,25 +293,52 @@ export function PublicApiDirectory() {
           {filteredApis.map((api) => {
             const domain = getDomain(api.url);
             const authBadge = getAuthBadge(api.auth);
+            const itemId = `api:${api.category}:${api.name}`;
+            const saved = isSaved(itemId);
             return (
-              <a
+              <article
                 key={`${api.category}-${api.name}`}
-                href={api.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex flex-col justify-between rounded-xl border border-zinc-200 bg-white p-4 transition-colors duration-150 hover:border-zinc-300 hover:bg-zinc-50/70 focus-visible:outline-2 focus-visible:outline-zinc-900 dark:border-white/[0.08] dark:bg-[#050505] dark:hover:border-white/[0.18] dark:hover:bg-[#0a0a0c] dark:focus-visible:outline-white"
+                className="group flex flex-col justify-between rounded-xl border border-zinc-200 bg-white p-4 transition-colors duration-150 hover:border-zinc-300 hover:bg-zinc-50/70 dark:border-white/[0.08] dark:bg-[#050505] dark:hover:border-white/[0.18] dark:hover:bg-[#0a0a0c]"
               >
                 <div>
                   <div className="flex items-start justify-between gap-2">
-                    <div className="min-w-0">
-                      <h3 className="truncate text-[14.5px] font-semibold tracking-tight text-zinc-900 dark:text-white">
-                        {api.name}
-                      </h3>
+                    <div className="min-w-0 flex-1">
+                      <a
+                        href={api.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex max-w-full items-center gap-1.5 text-[14.5px] font-semibold tracking-tight text-zinc-900 transition-colors hover:text-zinc-600 focus-visible:underline dark:text-white dark:hover:text-zinc-300"
+                      >
+                        <span className="truncate">{api.name}</span>
+                        <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-zinc-400 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 dark:text-zinc-500" />
+                      </a>
                       <p className="mt-0.5 truncate font-mono text-[11px] text-zinc-400 dark:text-zinc-500">
                         {domain}
                       </p>
                     </div>
-                    <ArrowUpRight className="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-zinc-700 dark:text-zinc-500 dark:group-hover:text-zinc-200" />
+                    <button
+                      type="button"
+                      onClick={() =>
+                        toggleItem({
+                          id: itemId,
+                          title: api.name,
+                          url: api.url,
+                          subtitle: `${api.category} · ${authBadge.label}`,
+                        })
+                      }
+                      aria-pressed={saved}
+                      aria-label={saved ? `Remove ${api.name} from saved stack` : `Save ${api.name} to stack`}
+                      className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md border transition-colors focus-visible:outline-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-white ${
+                        saved
+                          ? 'border-emerald-600/30 bg-emerald-600/10 text-emerald-700 dark:border-emerald-400/30 dark:bg-emerald-400/10 dark:text-emerald-400'
+                          : 'border-transparent text-zinc-400 hover:border-zinc-200 hover:bg-zinc-100 hover:text-zinc-700 dark:text-zinc-500 dark:hover:border-white/10 dark:hover:bg-white/[0.04] dark:hover:text-zinc-200'
+                      }`}
+                    >
+                      <Bookmark
+                        className={`h-3.5 w-3.5 ${saved ? 'fill-current' : ''}`}
+                        aria-hidden="true"
+                      />
+                    </button>
                   </div>
 
                   <p className="mt-2.5 text-[13px] leading-relaxed text-zinc-600 dark:text-zinc-400">
@@ -329,7 +361,7 @@ export function PublicApiDirectory() {
                     </span>
                   )}
                 </div>
-              </a>
+              </article>
             );
           })}
         </div>

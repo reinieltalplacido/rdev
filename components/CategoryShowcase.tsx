@@ -8,6 +8,7 @@ import {
   Boxes,
   CheckCheck,
   Cloud,
+  Compass,
   Database,
   FileText,
   Globe,
@@ -15,6 +16,7 @@ import {
   Layers,
   Map,
   Newspaper,
+  Package,
   Paintbrush,
   Palette,
   Shapes,
@@ -39,6 +41,8 @@ export type CategoryIconName =
   | 'wrench'
   | 'check'
   | 'cloud'
+  | 'compass'
+  | 'package'
   | 'workflow'
   | 'shapes'
   | 'sparkles'
@@ -66,6 +70,8 @@ const CATEGORY_ICONS: Record<
   wrench: Wrench,
   check: CheckCheck,
   cloud: Cloud,
+  compass: Compass,
+  package: Package,
   workflow: Workflow,
   shapes: Shapes,
   sparkles: Sparkles,

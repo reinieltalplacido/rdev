@@ -1,5 +1,8 @@
-import React from 'react';
-import { ArrowUpRight } from 'lucide-react';
+'use client';
+
+import React, { useState } from 'react';
+import { ArrowUpRight, Bookmark, Check, Copy, Terminal } from 'lucide-react';
+import { useSavedStack } from '@/components/SavedStackContext';
 
 export type PreviewPreset = 'shadcn' | 'radix' | 'aceternity' | 'magicui';
 
@@ -11,6 +14,7 @@ export interface ResourceCardProps {
   tags?: string[];
   image?: string;
   preview?: PreviewPreset;
+  install?: string;
 }
 
 function slugifyTitle(text: string): string {
@@ -167,7 +171,7 @@ export function ResourceGrid({ children }: { children: React.ReactNode }) {
   );
 }
 
-/** Visual resource showcase card with 16:9 image/preview stage, link header, description, and tags. */
+/** Visual resource showcase card with 16:9 image/preview stage, link header, description, tags, install snippet, and bookmark. */
 export function ResourceCard({
   id,
   title,
@@ -176,9 +180,20 @@ export function ResourceCard({
   tags,
   image,
   preview,
+  install,
 }: ResourceCardProps) {
   const domain = getDomain(url);
   const cardId = id ?? slugifyTitle(title);
+  const { isSaved, toggleItem } = useSavedStack();
+  const [copied, setCopied] = useState(false);
+  const saved = isSaved(`card:${url}`);
+
+  const handleCopyInstall = async () => {
+    if (!install) return;
+    await navigator.clipboard.writeText(install);
+    setCopied(true);
+    setTimeout(() => setCopied(false), 1600);
+  };
 
   return (
     <article
@@ -207,19 +222,72 @@ export function ResourceCard({
       </a>
 
       <div className="flex flex-1 flex-col p-4">
-        <a
-          href={url}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex w-fit items-center gap-1.5 text-[15px] font-semibold tracking-tight text-zinc-900 transition-colors hover:text-zinc-600 focus-visible:underline dark:text-white dark:hover:text-zinc-300"
-        >
-          <span>{title}</span>
-          <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-zinc-400 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 dark:text-zinc-500" />
-        </a>
+        <div className="flex items-start justify-between gap-2">
+          <a
+            href={url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex w-fit items-center gap-1.5 text-[15px] font-semibold tracking-tight text-zinc-900 transition-colors hover:text-zinc-600 focus-visible:underline dark:text-white dark:hover:text-zinc-300"
+          >
+            <span>{title}</span>
+            <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-zinc-400 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 dark:text-zinc-500" />
+          </a>
+
+          <button
+            type="button"
+            onClick={() =>
+              toggleItem({
+                id: `card:${url}`,
+                title,
+                url,
+                subtitle: domain,
+                install,
+              })
+            }
+            aria-pressed={saved}
+            aria-label={saved ? `Remove ${title} from saved stack` : `Save ${title} to stack`}
+            className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md border transition-colors focus-visible:outline-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-white ${
+              saved
+                ? 'border-emerald-600/30 bg-emerald-600/10 text-emerald-700 dark:border-emerald-400/30 dark:bg-emerald-400/10 dark:text-emerald-400'
+                : 'border-transparent text-zinc-400 hover:border-zinc-200 hover:bg-zinc-50 hover:text-zinc-700 dark:text-zinc-500 dark:hover:border-white/10 dark:hover:bg-white/[0.04] dark:hover:text-zinc-200'
+            }`}
+          >
+            <Bookmark
+              className={`h-3.5 w-3.5 ${saved ? 'fill-current' : ''}`}
+              aria-hidden="true"
+            />
+          </button>
+        </div>
 
         <p className="mt-2 text-[13px] leading-relaxed text-zinc-600 dark:text-zinc-400">
           {description}
         </p>
+
+        {install && (
+          <div className="mt-3 flex items-center justify-between gap-2 rounded-lg border border-zinc-200/80 bg-zinc-50 px-2.5 py-1.5 dark:border-white/[0.08] dark:bg-black">
+            <div className="flex min-w-0 items-center gap-2">
+              <Terminal
+                className="h-3.5 w-3.5 shrink-0 text-zinc-400 dark:text-zinc-500"
+                aria-hidden="true"
+              />
+              <code className="truncate font-mono text-[11px] text-zinc-700 dark:text-zinc-300">
+                {install}
+              </code>
+            </div>
+            <button
+              type="button"
+              onClick={handleCopyInstall}
+              aria-label={`Copy command ${install}`}
+              className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded text-zinc-500 transition-colors hover:bg-zinc-200/70 hover:text-zinc-950 focus-visible:outline-2 focus-visible:outline-zinc-900 dark:text-zinc-400 dark:hover:bg-white/[0.08] dark:hover:text-white dark:focus-visible:outline-white"
+            >
+              {copied ? (
+                <Check className="h-3 w-3 text-emerald-600 dark:text-emerald-400" />
+              ) : (
+                <Copy className="h-3 w-3" />
+              )}
+            </button>
+          </div>
+        )}
 
         {tags && tags.length > 0 && (
           <div className="mt-3 flex flex-wrap items-center gap-1.5">

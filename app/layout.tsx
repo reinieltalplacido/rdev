@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { RootProvider } from "fumadocs-ui/provider/next";
 import { getSiteUrl } from "@/lib/site-url";
+import {
+  SavedStackDrawer,
+  SavedStackProvider,
+} from "@/components/SavedStackContext";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -74,7 +78,12 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <body className="flex min-h-screen flex-col">
-        <RootProvider>{children}</RootProvider>
+        <RootProvider>
+          <SavedStackProvider>
+            {children}
+            <SavedStackDrawer />
+          </SavedStackProvider>
+        </RootProvider>
       </body>
     </html>
   );
