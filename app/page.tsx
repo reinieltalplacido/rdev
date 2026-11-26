@@ -10,6 +10,9 @@ export const metadata: Metadata = {
   title: 'Rdev — Web Libraries, Developer Resources & Public APIs',
   description:
     'A clean collection of web libraries, design resources, documentation links, and free public APIs.',
+  alternates: {
+    canonical: '/',
+  },
 };
 
 export default function HomePage() {

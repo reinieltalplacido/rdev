@@ -27,6 +27,7 @@ export const metadata: Metadata = {
   description: "Curated tools, UI libraries, APIs, and guides for modern web developers.",
   openGraph: {
     type: "website",
+    url: "/",
     siteName: "Rdev",
     title: "Rdev — All your dev tools in one place",
     description: "Libraries, design inspiration, AI skills, and free public APIs organized cleanly.",
