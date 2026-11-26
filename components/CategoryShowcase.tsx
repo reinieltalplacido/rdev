@@ -22,6 +22,7 @@ import {
   Sparkles,
   Type,
   Wand2,
+  Workflow,
   Wrench,
 } from 'lucide-react';
 
@@ -38,6 +39,7 @@ export type CategoryIconName =
   | 'wrench'
   | 'check'
   | 'cloud'
+  | 'workflow'
   | 'shapes'
   | 'sparkles'
   | 'type'
@@ -64,6 +66,7 @@ const CATEGORY_ICONS: Record<
   wrench: Wrench,
   check: CheckCheck,
   cloud: Cloud,
+  workflow: Workflow,
   shapes: Shapes,
   sparkles: Sparkles,
   type: Type,

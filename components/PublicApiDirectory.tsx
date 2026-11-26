@@ -142,14 +142,14 @@ export function PublicApiDirectory() {
               }}
               aria-label="Search public APIs"
               placeholder="Search APIs by name, category, or use case..."
-              className="h-9 w-full rounded-lg border border-zinc-200 bg-zinc-50/70 pr-10 pl-9 text-[13px] text-zinc-900 placeholder:text-zinc-400 focus-visible:border-zinc-400 focus-visible:outline-none dark:border-white/[0.08] dark:bg-black dark:text-white dark:placeholder:text-zinc-500 dark:focus-visible:border-white/25"
+              className="h-11 w-full rounded-lg border border-zinc-200 bg-zinc-50/70 pr-10 pl-9 text-sm text-zinc-900 placeholder:text-zinc-400 focus-visible:border-zinc-400 focus-visible:outline-none dark:border-white/[0.08] dark:bg-black dark:text-white dark:placeholder:text-zinc-500 dark:focus-visible:border-white/25"
             />
             {query ? (
               <button
                 type="button"
                 onClick={() => setQuery('')}
                 aria-label="Clear search"
-                className="absolute top-1/2 right-2.5 flex h-5 w-5 -translate-y-1/2 items-center justify-center rounded text-zinc-400 hover:text-zinc-700 focus-visible:outline-2 focus-visible:outline-zinc-900 dark:text-zinc-500 dark:hover:text-zinc-200 dark:focus-visible:outline-white"
+                className="absolute top-1/2 right-2 flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded text-zinc-400 hover:text-zinc-700 focus-visible:outline-2 focus-visible:outline-zinc-900 dark:text-zinc-500 dark:hover:text-zinc-200 dark:focus-visible:outline-white"
               >
                 <X className="h-3.5 w-3.5" />
               </button>
@@ -166,7 +166,7 @@ export function PublicApiDirectory() {
           <div
             role="group"
             aria-label="Filter by authentication type"
-            className="flex flex-wrap items-center gap-1 rounded-lg border border-zinc-200 bg-zinc-50/70 p-1 dark:border-white/[0.08] dark:bg-black"
+            className="grid grid-cols-4 gap-1 rounded-lg border border-zinc-200 bg-zinc-50/70 p-1 sm:flex sm:items-center dark:border-white/[0.08] dark:bg-black"
           >
             {AUTH_OPTIONS.map((option) => {
               const active = selectedAuth === option.value;
@@ -176,7 +176,7 @@ export function PublicApiDirectory() {
                   type="button"
                   aria-pressed={active}
                   onClick={() => setSelectedAuth(option.value)}
-                  className={`rounded-md px-2.5 py-1 text-[12px] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-white ${
+                  className={`inline-flex min-h-[36px] items-center justify-center rounded-md px-2.5 py-1 text-[12px] font-medium whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-white ${
                     active
                       ? 'bg-zinc-900 text-white dark:bg-white dark:text-black'
                       : 'text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-white'
@@ -193,13 +193,13 @@ export function PublicApiDirectory() {
         <div
           role="group"
           aria-label="Filter by API category"
-          className="flex flex-wrap items-center gap-1.5"
+          className="flex items-center gap-1.5 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible sm:pb-0"
         >
           <button
             type="button"
             aria-pressed={selectedCategory === 'All'}
             onClick={() => setSelectedCategory('All')}
-            className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-[12px] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-white ${
+            className={`inline-flex min-h-[38px] shrink-0 items-center gap-1.5 rounded-lg border px-2.5 py-1 text-[12px] font-medium whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-white ${
               selectedCategory === 'All'
                 ? 'border-zinc-900 bg-zinc-900 text-white dark:border-white dark:bg-white dark:text-black'
                 : 'border-zinc-200 bg-zinc-50/70 text-zinc-600 hover:border-zinc-300 hover:text-zinc-950 dark:border-white/[0.08] dark:bg-black dark:text-zinc-400 dark:hover:border-white/20 dark:hover:text-white'
@@ -226,7 +226,7 @@ export function PublicApiDirectory() {
                 type="button"
                 aria-pressed={active}
                 onClick={() => setSelectedCategory(category)}
-                className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-[12px] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-white ${
+                className={`inline-flex min-h-[38px] shrink-0 items-center gap-1.5 rounded-lg border px-2.5 py-1 text-[12px] font-medium whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-white ${
                   active
                     ? 'border-zinc-900 bg-zinc-900 text-white dark:border-white dark:bg-white dark:text-black'
                     : 'border-zinc-200 bg-zinc-50/70 text-zinc-600 hover:border-zinc-300 hover:text-zinc-950 dark:border-white/[0.08] dark:bg-black dark:text-zinc-400 dark:hover:border-white/20 dark:hover:text-white'

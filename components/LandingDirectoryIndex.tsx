@@ -23,15 +23,16 @@ import {
   ShieldCheck,
   Type,
   Wand2,
+  Workflow,
   Wrench,
 } from 'lucide-react';
 import {
-  CATALOG_TOTALS,
   LIBRARIES_DIRECTORY,
   RESOURCES_DIRECTORY,
   type DirectoryGroup,
   type DirectoryIconKey,
 } from '@/lib/landing-catalog';
+import { ScrollPopup } from '@/components/ScrollPopup';
 
 const ICON_COMPONENTS: Record<
   DirectoryIconKey,
@@ -49,6 +50,7 @@ const ICON_COMPONENTS: Record<
   wrench: Wrench,
   check: CheckCheck,
   cloud: Cloud,
+  workflow: Workflow,
   shapes: Shapes,
   type: Type,
   book: BookOpen,
@@ -147,35 +149,42 @@ export function LandingDirectoryIndex() {
   return (
     <section aria-labelledby="directory-index-heading" className="mt-20">
       <div className="mx-auto max-w-2xl text-center">
-        <h2
-          id="directory-index-heading"
-          className="text-2xl font-semibold tracking-tight text-zinc-950 sm:text-3xl dark:text-white"
-        >
-          Browse all 21 guides
-        </h2>
-        <p className="mt-2.5 text-sm leading-relaxed text-pretty text-zinc-600 sm:text-base dark:text-zinc-300">
-          {CATALOG_TOTALS.visualPreviewCount} visual previews and{' '}
-          {CATALOG_TOTALS.publicApiCount} public APIs organized to mirror the
-          Rdev sidebar.
-        </p>
+        <ScrollPopup delayMs={0}>
+          <h2
+            id="directory-index-heading"
+            className="text-2xl font-semibold tracking-tight text-zinc-950 sm:text-3xl dark:text-white"
+          >
+            Explore
+          </h2>
+        </ScrollPopup>
+
+        <ScrollPopup delayMs={130}>
+          <p className="mt-2.5 text-sm leading-relaxed text-pretty text-zinc-600 sm:text-base dark:text-zinc-300">
+            Pick a category to jump straight into the tools and guides you need.
+          </p>
+        </ScrollPopup>
       </div>
 
       <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-2">
-        <DirectoryColumn
-          title="Libraries"
-          summary={`${CATALOG_TOTALS.librariesVisualCount} packages and ${CATALOG_TOTALS.publicApiCount} public APIs`}
-          href="/docs/libraries"
-          icon={<Package className="h-4 w-4" aria-hidden="true" />}
-          groups={LIBRARIES_DIRECTORY}
-        />
+        <ScrollPopup delayMs={240}>
+          <DirectoryColumn
+            title="Libraries"
+            summary="UI kits, styling, databases, auth, hosting, and APIs"
+            href="/docs/libraries"
+            icon={<Package className="h-4 w-4" aria-hidden="true" />}
+            groups={LIBRARIES_DIRECTORY}
+          />
+        </ScrollPopup>
 
-        <DirectoryColumn
-          title="Resources"
-          summary={`${CATALOG_TOTALS.resourcesVisualCount} design, docs, and career guides`}
-          href="/docs/resources"
-          icon={<Compass className="h-4 w-4" aria-hidden="true" />}
-          groups={RESOURCES_DIRECTORY}
-        />
+        <ScrollPopup delayMs={360}>
+          <DirectoryColumn
+            title="Resources"
+            summary="Design inspiration, colors, fonts, docs, and learning paths"
+            href="/docs/resources"
+            icon={<Compass className="h-4 w-4" aria-hidden="true" />}
+            groups={RESOURCES_DIRECTORY}
+          />
+        </ScrollPopup>
       </div>
     </section>
   );

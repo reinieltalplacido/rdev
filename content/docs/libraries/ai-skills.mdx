@@ -1,0 +1,64 @@
+---
+title: AI Skills
+description: Open agent skill standards, registries, and reusable SKILL.md workflows for AI coding tools.
+---
+
+import { Callout } from "fumadocs-ui/components/callout";
+
+Equip coding agents with repeatable engineering, UI craft, and domain workflows using portable `SKILL.md` skill packages.
+
+## Registries & Open Standards
+
+<ResourceGrid>
+  <ResourceCard
+    title="skills.sh"
+    url="https://skills.sh"
+    tags={["Registry", "CLI Install", "Vercel"]}
+    description="Open agent skills directory and CLI registry for discovering, ranking, and installing community skills via npx skills add."
+    image="/previews/ai-skills/skills-sh.png"
+  />
+  <ResourceCard
+    title="Agent Skills"
+    url="https://agentskills.io"
+    tags={["Open Standard", "SKILL.md", "Cross-Agent"]}
+    description="Official open format defining portable SKILL.md folders with progressive context loading across coding agents and IDEs."
+    image="/previews/ai-skills/agentskills.png"
+  />
+  <ResourceCard
+    title="Anthropic Skills"
+    url="https://github.com/anthropics/skills"
+    tags={["Reference Repo", "Claude", "Open Source"]}
+    description="Public repository of reference agent skills covering document workflows, design craft, MCP creation, and coding utilities."
+    image="/previews/ai-skills/anthropic-skills.png"
+  />
+</ResourceGrid>
+
+## Design & Engineering Skill Packs
+
+<ResourceGrid>
+  <ResourceCard
+    title="Impeccable"
+    url="https://impeccable.style"
+    tags={["UI Craft", "Design Tokens", "Anti-Slop"]}
+    description="Design vocabulary, anti-pattern detector, and UI polish workflows that help coding agents build clean, distinctive interfaces."
+    image="/previews/ai-skills/impeccable.png"
+  />
+  <ResourceCard
+    title="Superpowers"
+    url="https://github.com/obra/superpowers"
+    tags={["TDD", "Planning", "Code Review"]}
+    description="Agentic software engineering methodology adding structured brainstorming, implementation plans, TDD, and systematic debugging skills."
+    image="/previews/ai-skills/superpowers.png"
+  />
+  <ResourceCard
+    title="UI/UX Pro Max"
+    url="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    tags={["Design Intelligence", "Palettes", "UX Rules"]}
+    description="Searchable UI/UX skill bundling color palettes, font pairings, accessibility checklists, and multi-stack layout systems."
+    image="/previews/ai-skills/ui-ux-pro-max.png"
+  />
+</ResourceGrid>
+
+<Callout type="info">
+  Install skills from public GitHub repositories directly with `npx skills add owner/repo` or drop portable `SKILL.md` folders into your workspace `.agent/skills` or `.claude/skills` directory.
+</Callout>

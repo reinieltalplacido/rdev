@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { RootProvider } from "fumadocs-ui/provider/next";
+import { getSiteUrl } from "@/lib/site-url";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -14,11 +15,32 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(getSiteUrl()),
   title: {
     template: "%s | Rdev",
     default: "Rdev — Developer Knowledge Base & Resources",
   },
   description: "Curated tools, UI libraries, APIs, and guides for modern web developers.",
+  openGraph: {
+    type: "website",
+    siteName: "Rdev",
+    title: "Rdev — All your dev tools in one place",
+    description: "Libraries, design inspiration, AI skills, and free public APIs organized cleanly.",
+    images: [
+      {
+        url: "/showcase/rdev-libraries-dark.png",
+        width: 1440,
+        height: 900,
+        alt: "Rdev Developer Knowledge Base",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Rdev — All your dev tools in one place",
+    description: "Libraries, design inspiration, AI skills, and free public APIs organized cleanly.",
+    images: ["/showcase/rdev-libraries-dark.png"],
+  },
   icons: {
     icon: [
       {

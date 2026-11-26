@@ -29,6 +29,7 @@ import {
   Headphones,
   Award,
   Globe,
+  Workflow,
 } from 'lucide-react';
 import { PUBLIC_APIS } from '@/lib/public-apis';
 
@@ -47,6 +48,7 @@ const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
   '/docs/libraries/utilities': Wrench,
   '/docs/libraries/testing': CheckCheck,
   '/docs/libraries/hosting': Cloud,
+  '/docs/libraries/ai-skills': Workflow,
 
   // Resources
   '/docs/resources': Compass,
@@ -75,6 +77,7 @@ const COUNT_MAP: Record<string, string> = {
   '/docs/libraries/utilities': '6',
   '/docs/libraries/testing': '4',
   '/docs/libraries/hosting': '4',
+  '/docs/libraries/ai-skills': '6',
 
   // Resources counts
   '/docs/resources/design-inspiration': '6',
@@ -97,8 +100,13 @@ interface ActiveMotionState {
   duration: number;
 }
 
+interface SidebarNavMotionContextValue {
+  getActive: () => ActiveMotionState | null;
+  setActive: (next: ActiveMotionState) => void;
+}
+
 const SidebarNavMotionContext =
-  createContext<React.RefObject<ActiveMotionState | null> | null>(null);
+  createContext<SidebarNavMotionContextValue | null>(null);
 
 function getSection(url: string): string {
   if (url.startsWith('/docs/resources')) return 'resources';
@@ -113,8 +121,17 @@ export function SidebarNavMotionProvider({
   children: React.ReactNode;
 }) {
   const activeStateRef = useRef<ActiveMotionState | null>(null);
+  const value = React.useMemo<SidebarNavMotionContextValue>(
+    () => ({
+      getActive: () => activeStateRef.current,
+      setActive: (next) => {
+        activeStateRef.current = next;
+      },
+    }),
+    []
+  );
   return (
-    <SidebarNavMotionContext.Provider value={activeStateRef}>
+    <SidebarNavMotionContext.Provider value={value}>
       {children}
     </SidebarNavMotionContext.Provider>
   );
@@ -143,7 +160,7 @@ export function CustomSidebarItem({ item }: { item: PageTree.Item }) {
     const currPill = pillRef.current;
     if (!currLink || !currPill) return;
 
-    const prev = motionCtx.current;
+    const prev = motionCtx.getActive();
     const currSection = getSection(item.url);
     const now = performance.now();
     const prefersReduced =
@@ -151,19 +168,19 @@ export function CustomSidebarItem({ item }: { item: PageTree.Item }) {
       window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     if (!prev) {
-      motionCtx.current = {
+      motionCtx.setActive({
         url: item.url,
         section: currSection,
         linkEl: currLink,
         fromDeltaY: 0,
         startTime: now,
         duration: 0,
-      };
+      });
       return;
     }
 
     if (prev.url === item.url) {
-      motionCtx.current = { ...prev, linkEl: currLink };
+      motionCtx.setActive({ ...prev, linkEl: currLink });
       return;
     }
 
@@ -172,14 +189,14 @@ export function CustomSidebarItem({ item }: { item: PageTree.Item }) {
         duration: 140,
         easing: 'ease-out',
       });
-      motionCtx.current = {
+      motionCtx.setActive({
         url: item.url,
         section: currSection,
         linkEl: currLink,
         fromDeltaY: 0,
         startTime: now,
         duration: 0,
-      };
+      });
       return;
     }
 
@@ -201,14 +218,14 @@ export function CustomSidebarItem({ item }: { item: PageTree.Item }) {
         duration: 140,
         easing: 'ease-out',
       });
-      motionCtx.current = {
+      motionCtx.setActive({
         url: item.url,
         section: currSection,
         linkEl: currLink,
         fromDeltaY: 0,
         startTime: now,
         duration: 0,
-      };
+      });
       return;
     }
 
@@ -242,23 +259,23 @@ export function CustomSidebarItem({ item }: { item: PageTree.Item }) {
         }
       );
 
-      motionCtx.current = {
+      motionCtx.setActive({
         url: item.url,
         section: currSection,
         linkEl: currLink,
         fromDeltaY: deltaY,
         startTime: now,
         duration,
-      };
+      });
     } else {
-      motionCtx.current = {
+      motionCtx.setActive({
         url: item.url,
         section: currSection,
         linkEl: currLink,
         fromDeltaY: 0,
         startTime: now,
         duration: 0,
-      };
+      });
     }
   }, [isActive, item.url, motionCtx]);
 

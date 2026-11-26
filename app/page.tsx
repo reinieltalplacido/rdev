@@ -5,12 +5,11 @@ import { LandingDirectoryIndex } from '@/components/LandingDirectoryIndex';
 import { LandingHeroActions } from '@/components/LandingHeroActions';
 import { LandingNavbar } from '@/components/LandingNavbar';
 import { LandingShowcase } from '@/components/LandingShowcase';
-import { CATALOG_TOTALS } from '@/lib/landing-catalog';
 
 export const metadata: Metadata = {
   title: 'Rdev — Web Libraries, Developer Resources & Public APIs',
   description:
-    'Curated web engineering libraries, design systems, documentation links, and 168 filterable public APIs in one fast reference.',
+    'A clean collection of web libraries, design resources, documentation links, and free public APIs.',
 };
 
 export default function HomePage() {
@@ -33,17 +32,19 @@ export default function HomePage() {
           >
             <h1
               id="hero-heading"
-              className="mx-auto text-[clamp(2.15rem,4.8vw,3.75rem)] font-semibold leading-[1.06] tracking-[-0.035em] text-balance text-zinc-950 dark:text-white"
+              className="rdev-enter mx-auto text-[clamp(2.15rem,4.8vw,3.75rem)] font-semibold leading-[1.06] tracking-[-0.035em] text-balance text-zinc-950 dark:text-white"
             >
-              Curated web tools, docs, and APIs.
+              All your dev tools in one place.
             </h1>
 
-            <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-pretty text-zinc-600 sm:text-lg dark:text-zinc-300">
-              {CATALOG_TOTALS.totalEntriesCount} vetted libraries, design
-              references, and public APIs in one workspace.
+            <p className="rdev-enter rdev-enter-delay-1 mx-auto mt-4 max-w-xl text-base leading-relaxed text-pretty text-zinc-600 sm:text-lg dark:text-zinc-300">
+              Libraries, design inspiration, and free APIs, organized cleanly
+              so you can build faster.
             </p>
 
-            <LandingHeroActions />
+            <div className="rdev-enter rdev-enter-delay-2">
+              <LandingHeroActions />
+            </div>
           </section>
 
           <LandingShowcase />

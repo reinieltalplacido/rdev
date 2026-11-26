@@ -13,6 +13,7 @@ export type DirectoryIconKey =
   | 'wrench'
   | 'check'
   | 'cloud'
+  | 'workflow'
   | 'shapes'
   | 'type'
   | 'book'
@@ -133,6 +134,13 @@ export const LIBRARIES_DIRECTORY: DirectoryGroup[] = [
         count: 4,
         icon: 'cloud',
       },
+      {
+        title: 'AI Skills',
+        description: 'skills.sh, Agent Skills, Impeccable, Superpowers, UI/UX Pro Max',
+        href: '/docs/libraries/ai-skills',
+        count: 6,
+        icon: 'workflow',
+      },
     ],
   },
 ];
@@ -219,10 +227,10 @@ export const RESOURCES_DIRECTORY: DirectoryGroup[] = [
 ];
 
 export const CATALOG_TOTALS = {
-  librariesVisualCount: 56,
+  librariesVisualCount: 62,
   resourcesVisualCount: 58,
   publicApiCount: PUBLIC_APIS.length,
-  visualPreviewCount: 114,
-  guidePagesCount: 21,
-  totalEntriesCount: 56 + 58 + PUBLIC_APIS.length,
+  visualPreviewCount: 120,
+  guidePagesCount: 22,
+  totalEntriesCount: 62 + 58 + PUBLIC_APIS.length,
 } as const;
