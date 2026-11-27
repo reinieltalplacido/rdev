@@ -99,6 +99,20 @@ export default function HomePage() {
             >
               Public APIs
             </Link>
+            <Link
+              href="/llms.txt"
+              className="inline-flex min-h-[36px] items-center transition-colors hover:text-zinc-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:hover:text-white dark:focus-visible:outline-white"
+            >
+              llms.txt
+            </Link>
+            <a
+              href="https://github.com/reinieltalplacido/rdev/issues/new?template=submit-resource.yml"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[36px] items-center transition-colors hover:text-zinc-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:hover:text-white dark:focus-visible:outline-white"
+            >
+              Submit resource
+            </a>
             <a
               href="https://github.com/reinieltalplacido/rdev"
               target="_blank"

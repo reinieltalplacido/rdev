@@ -30,6 +30,9 @@ import {
   Award,
   Globe,
   Workflow,
+  CreditCard,
+  Plug,
+  LayoutTemplate,
 } from 'lucide-react';
 import { PUBLIC_APIS } from '@/lib/public-apis';
 
@@ -44,17 +47,20 @@ const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
   '/docs/libraries/databases': Database,
   '/docs/libraries/auth': ShieldCheck,
   '/docs/libraries/ai-tools': Bot,
+  '/docs/libraries/payments-and-email': CreditCard,
   '/docs/libraries/public-apis': Globe,
   '/docs/libraries/utilities': Wrench,
   '/docs/libraries/testing': CheckCheck,
   '/docs/libraries/hosting': Cloud,
   '/docs/libraries/ai-skills': Workflow,
+  '/docs/libraries/mcp-servers': Plug,
 
   // Resources
   '/docs/resources': Compass,
   '/docs/resources/design-inspiration': Shapes,
   '/docs/resources/colors-and-palettes': Palette,
   '/docs/resources/typography-and-fonts': Type,
+  '/docs/resources/templates': LayoutTemplate,
   '/docs/resources/cheatsheets': BookOpen,
   '/docs/resources/developer-roadmaps': Map,
   '/docs/resources/official-docs': FileText,
@@ -73,16 +79,19 @@ const COUNT_MAP: Record<string, string> = {
   '/docs/libraries/databases': '4',
   '/docs/libraries/auth': '4',
   '/docs/libraries/ai-tools': '4',
+  '/docs/libraries/payments-and-email': '6',
   '/docs/libraries/public-apis': String(PUBLIC_APIS.length),
   '/docs/libraries/utilities': '6',
   '/docs/libraries/testing': '4',
   '/docs/libraries/hosting': '4',
   '/docs/libraries/ai-skills': '6',
+  '/docs/libraries/mcp-servers': '6',
 
   // Resources counts
   '/docs/resources/design-inspiration': '6',
   '/docs/resources/colors-and-palettes': '6',
   '/docs/resources/typography-and-fonts': '6',
+  '/docs/resources/templates': '6',
   '/docs/resources/cheatsheets': '8',
   '/docs/resources/developer-roadmaps': '4',
   '/docs/resources/official-docs': '8',

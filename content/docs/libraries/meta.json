@@ -13,11 +13,13 @@
     "databases",
     "auth",
     "ai-tools",
+    "payments-and-email",
     "public-apis",
     "---Tooling---",
     "utilities",
     "testing",
     "hosting",
-    "ai-skills"
+    "ai-skills",
+    "mcp-servers"
   ]
 }

@@ -1,0 +1,40 @@
+name: Suggest a Library or Resource
+description: Submit a vetted web library, AI skill, MCP server, design tool, or public API for Rdev.
+title: "[Resource]: "
+labels: ["resource-submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: e.g. shadcn/ui
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Libraries
+        - Resources
+        - Public APIs
+        - AI Skills
+        - MCP Servers
+        - Payments & Email
+        - Starter Templates
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Why should this be included?
+      placeholder: Short 1-2 sentence description of what makes it useful for web developers.
+    validations:
+      required: true

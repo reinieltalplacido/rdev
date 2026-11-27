@@ -1,0 +1,68 @@
+---
+title: MCP Servers
+description: Official Model Context Protocol servers connecting AI coding agents to live docs, browsers, databases, and repositories.
+---
+
+import { Callout } from "fumadocs-ui/components/callout";
+
+Model Context Protocol (MCP) servers give AI coding assistants direct, typed access to live documentation, databases, browsers, and GitHub workflows.
+
+## Documentation & Ecosystem
+
+<ResourceGrid>
+  <ResourceCard
+    title="Context7"
+    url="https://context7.com"
+    tags={["Docs MCP", "Upstash", "Versioned"]}
+    install="npx -y @upstash/context7-mcp"
+    description="Fetches up-to-date, version-specific library documentation and code examples directly into your AI coding assistant's context."
+    image="/previews/mcp-servers/context7.png"
+  />
+  <ResourceCard
+    title="Model Context Protocol"
+    url="https://modelcontextprotocol.io"
+    tags={["Open Spec", "SDKs", "Reference Servers"]}
+    description="Official specification, architecture guides, and reference server implementations for building and connecting MCP tools."
+    image="/previews/mcp-servers/mcp.png"
+  />
+  <ResourceCard
+    title="GitHub MCP Server"
+    url="https://github.com/github/github-mcp-server"
+    tags={["GitHub", "Issues & PRs", "Official"]}
+    description="GitHub's official MCP server for inspecting repositories, managing pull requests, reading code scanning alerts, and automating workflows."
+    image="/previews/mcp-servers/github-mcp.png"
+  />
+</ResourceGrid>
+
+## Browser & Database Tooling
+
+<ResourceGrid>
+  <ResourceCard
+    title="Playwright MCP"
+    url="https://github.com/microsoft/playwright-mcp"
+    tags={["Browser", "Accessibility Tree", "Microsoft"]}
+    install="npx @playwright/mcp@latest"
+    description="Browser automation MCP server using structured accessibility snapshots so agents inspect and interact with live pages deterministically."
+    image="/previews/mcp-servers/playwright-mcp.png"
+  />
+  <ResourceCard
+    title="Chrome DevTools MCP"
+    url="https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    tags={["DevTools", "Performance", "Debugging"]}
+    install="npx chrome-devtools-mcp@latest"
+    description="Gives coding agents direct control of Chrome DevTools for network inspection, DOM debugging, screenshots, and Core Web Vitals traces."
+    image="/previews/mcp-servers/chrome-devtools-mcp.png"
+  />
+  <ResourceCard
+    title="Neon MCP Server"
+    url="https://neon.tech/docs/ai/neon-mcp-server"
+    tags={["Postgres", "Branching", "Natural Language"]}
+    install="npx -y @neondatabase/mcp-server-neon"
+    description="Official Neon MCP server enabling AI assistants to create database branches, inspect schemas, and run safe Postgres migrations."
+    image="/previews/mcp-servers/neon-mcp.png"
+  />
+</ResourceGrid>
+
+<Callout type="info">
+  Configure MCP servers cleanly per project in `.mcp.json`, Cursor settings, or Claude Desktop without exposing database or API secrets in source control.
+</Callout>

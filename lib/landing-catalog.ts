@@ -13,6 +13,9 @@ export type DirectoryIconKey =
   | 'wrench'
   | 'check'
   | 'cloud'
+  | 'creditCard'
+  | 'layoutTemplate'
+  | 'plug'
   | 'workflow'
   | 'shapes'
   | 'type'
@@ -102,6 +105,13 @@ export const LIBRARIES_DIRECTORY: DirectoryGroup[] = [
         icon: 'bot',
       },
       {
+        title: 'Payments & Email',
+        description: 'Stripe, Polar, Lemon Squeezy, Resend, React Email, Loops',
+        href: '/docs/libraries/payments-and-email',
+        count: 6,
+        icon: 'creditCard',
+      },
+      {
         title: 'Public APIs',
         description: '16 categories searchable by auth, CORS status, and endpoint domain',
         href: '/docs/libraries/public-apis',
@@ -141,6 +151,13 @@ export const LIBRARIES_DIRECTORY: DirectoryGroup[] = [
         count: 6,
         icon: 'workflow',
       },
+      {
+        title: 'MCP Servers',
+        description: 'Context7, Model Context Protocol, Playwright MCP, Neon MCP',
+        href: '/docs/libraries/mcp-servers',
+        count: 6,
+        icon: 'plug',
+      },
     ],
   },
 ];
@@ -169,6 +186,13 @@ export const RESOURCES_DIRECTORY: DirectoryGroup[] = [
         href: '/docs/resources/typography-and-fonts',
         count: 6,
         icon: 'type',
+      },
+      {
+        title: 'Starter Templates',
+        description: 'Vercel Templates, shadcn/ui Blocks, Create T3 App, SaaS Starter',
+        href: '/docs/resources/templates',
+        count: 6,
+        icon: 'layoutTemplate',
       },
     ],
   },
@@ -227,10 +251,10 @@ export const RESOURCES_DIRECTORY: DirectoryGroup[] = [
 ];
 
 export const CATALOG_TOTALS = {
-  librariesVisualCount: 62,
-  resourcesVisualCount: 58,
+  librariesVisualCount: 74,
+  resourcesVisualCount: 64,
   publicApiCount: PUBLIC_APIS.length,
-  visualPreviewCount: 120,
-  guidePagesCount: 22,
-  totalEntriesCount: 62 + 58 + PUBLIC_APIS.length,
+  visualPreviewCount: 138,
+  guidePagesCount: 25,
+  totalEntriesCount: 74 + 64 + PUBLIC_APIS.length,
 } as const;

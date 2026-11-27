@@ -216,7 +216,7 @@ export const PUBLIC_APIS: PublicApiEntry[] = [
   {
     name: 'Wikipedia REST API',
     description: 'Page summaries, HTML content, random articles, and daily featured feeds.',
-    url: 'https://en.wikipedia.org/api/rest_v1',
+    url: 'https://en.wikipedia.org/api/rest_v1/',
     category: 'Books & Knowledge',
     auth: 'No',
     cors: 'Yes',
@@ -736,9 +736,9 @@ export const PUBLIC_APIS: PublicApiEntry[] = [
     cors: 'Yes',
   },
   {
-    name: 'Foodish API',
-    description: 'Random food dish photographs categorized by pizza, burger, pasta, and more.',
-    url: 'https://foodish-api.com',
+    name: 'Coffee API',
+    description: 'Random coffee drink images returned over simple, unauthenticated JSON/REST.',
+    url: 'https://coffee.alexflipnote.dev',
     category: 'Food & Drink',
     auth: 'No',
     cors: 'Yes',
@@ -748,7 +748,7 @@ export const PUBLIC_APIS: PublicApiEntry[] = [
   {
     name: 'PokéAPI',
     description: 'Comprehensive REST and GraphQL Pokémon stats, moves, items, and sprites.',
-    url: 'https://pokeapi.co/docs/v2',
+    url: 'https://pokeapi.co',
     category: 'Games & Comics',
     auth: 'No',
     cors: 'Yes',
@@ -1132,7 +1132,7 @@ export const PUBLIC_APIS: PublicApiEntry[] = [
   {
     name: 'USGS Earthquake API',
     description: 'Live global earthquake feeds, magnitudes, and GeoJSON event maps.',
-    url: 'https://earthquake.usgs.gov/fdsnws/event/1',
+    url: 'https://earthquake.usgs.gov/fdsnws/event/1/',
     category: 'Space & Science',
     auth: 'No',
     cors: 'Yes',
@@ -1326,9 +1326,9 @@ export const PUBLIC_APIS: PublicApiEntry[] = [
     cors: 'Yes',
   },
   {
-    name: 'WorldTimeAPI',
-    description: 'Plain-text and JSON current time, UTC offset, and DST data by timezone.',
-    url: 'https://worldtimeapi.org',
+    name: 'TimeAPI.io',
+    description: 'Free JSON and REST endpoints for current time, timezones, and date conversions.',
+    url: 'https://timeapi.io/swagger/index.html',
     category: 'Testing & Utilities',
     auth: 'No',
     cors: 'Yes',

@@ -9,16 +9,19 @@ import {
   CheckCheck,
   Cloud,
   Compass,
+  CreditCard,
   Database,
   FileText,
   Globe,
   Headphones,
   Layers,
+  LayoutTemplate,
   Map,
   Newspaper,
   Package,
   Paintbrush,
   Palette,
+  Plug,
   Shapes,
   ShieldCheck,
   Sparkles,
@@ -42,7 +45,10 @@ export type CategoryIconName =
   | 'check'
   | 'cloud'
   | 'compass'
+  | 'creditCard'
+  | 'layoutTemplate'
   | 'package'
+  | 'plug'
   | 'workflow'
   | 'shapes'
   | 'sparkles'
@@ -71,7 +77,10 @@ const CATEGORY_ICONS: Record<
   check: CheckCheck,
   cloud: Cloud,
   compass: Compass,
+  creditCard: CreditCard,
+  layoutTemplate: LayoutTemplate,
   package: Package,
+  plug: Plug,
   workflow: Workflow,
   shapes: Shapes,
   sparkles: Sparkles,

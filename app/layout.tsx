@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { RootProvider } from "fumadocs-ui/provider/next";
 import { getSiteUrl } from "@/lib/site-url";
 import {
@@ -85,6 +86,7 @@ export default function RootLayout({
             <SavedStackDrawer />
           </SavedStackProvider>
         </RootProvider>
+        <Analytics />
       </body>
     </html>
   );
